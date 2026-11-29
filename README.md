@@ -1,7 +1,6 @@
 # Understand better: an assistant for Meta's legal agreements
 
-Group project, Business Data Science (AIDAMS). An AI assistant that explains Meta's
-Terms of Service, Privacy Policy and the policy pages they link to.
+An AI assistant that explains Meta's Terms of Service, Privacy Policy and the policy pages they link to.
 
 **Pipeline**
 
