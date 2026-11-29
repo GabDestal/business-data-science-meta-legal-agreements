@@ -1,0 +1,168 @@
+{
+  "checked_at": "2026-11-29T20:53:27+00:00",
+  "domains": [
+    {
+      "domain": "help.instagram.com",
+      "status": 200,
+      "robots_found": true,
+      "collection_notice": true,
+      "star_rules": [
+        "Disallow: /*cursor=",
+        "Disallow: /*fb_comment_id=",
+        "Disallow: /ajax/",
+        "Disallow: /tealium/",
+        "Disallow: /intern/",
+        "Disallow: /internal/",
+        "Disallow: /login/",
+        "Disallow: /oidc/callback/",
+        "Disallow: /*.php"
+      ],
+      "urls": [
+        {
+          "url": "https://help.instagram.com/",
+          "allowed_for_star": true
+        }
+      ]
+    },
+    {
+      "domain": "mbasic.facebook.com",
+      "status": 200,
+      "robots_found": true,
+      "collection_notice": true,
+      "star_rules": [
+        "Disallow: /"
+      ],
+      "urls": [
+        {
+          "url": "https://mbasic.facebook.com/legal/terms/plain_text_terms/",
+          "allowed_for_star": false
+        },
+        {
+          "url": "https://mbasic.facebook.com/privacy/policy/printable/version/26776488768644674/",
+          "allowed_for_star": false
+        }
+      ]
+    },
+    {
+      "domain": "privacycenter.instagram.com",
+      "status": 404,
+      "robots_found": false,
+      "collection_notice": false,
+      "star_rules": [],
+      "urls": [
+        {
+          "url": "https://privacycenter.instagram.com/",
+          "allowed_for_star": null
+        }
+      ]
+    },
+    {
+      "domain": "transparency.meta.com",
+      "status": 200,
+      "robots_found": true,
+      "collection_notice": true,
+      "star_rules": [
+        "Disallow: /*cursor=",
+        "Disallow: /*fb_comment_id=",
+        "Disallow: /ajax/",
+        "Disallow: /tealium/",
+        "Disallow: /intern/",
+        "Disallow: /internal/",
+        "Disallow: /login/",
+        "Disallow: /oidc/callback/",
+        "Disallow: /*.php"
+      ],
+      "urls": [
+        {
+          "url": "https://transparency.meta.com/",
+          "allowed_for_star": true
+        }
+      ]
+    },
+    {
+      "domain": "www.facebook.com",
+      "status": 200,
+      "robots_found": true,
+      "collection_notice": true,
+      "star_rules": [
+        "Disallow: /"
+      ],
+      "urls": [
+        {
+          "url": "https://www.facebook.com/",
+          "allowed_for_star": false
+        }
+      ]
+    },
+    {
+      "domain": "www.meta.com",
+      "status": 200,
+      "robots_found": true,
+      "collection_notice": true,
+      "star_rules": [
+        "Disallow: /*cursor=",
+        "Disallow: /*fb_comment_id=",
+        "Disallow: /ajax/",
+        "Disallow: /tealium/",
+        "Disallow: /intern/",
+        "Disallow: /internal/",
+        "Disallow: /login/",
+        "Disallow: /oidc/callback/",
+        "Disallow: /*.php",
+        "Disallow: */search/",
+        "Disallow: *help/support/",
+        "Disallow: *help_app/",
+        "Disallow: */rma/*",
+        "Disallow: /a/fl?",
+        "Disallow: /bv/upload/",
+        "Disallow: /campaign/",
+        "Disallow: /*?cjevent=",
+        "Disallow: /*&cjevent=",
+        "Disallow: /common/referer_frame.php",
+        "Disallow: /connect/invite/",
+        "Disallow: /device-view/",
+        "Disallow: /*/device-view/",
+        "Disallow: /meta-employee-store/",
+        "Disallow: /order/",
+        "Disallow: /return/",
+        "Disallow: /s/",
+        "Disallow: /survey/",
+        "Disallow: /my/",
+        "Disallow: /rx/",
+        "Disallow: /cart/",
+        "Disallow: /bag/"
+      ],
+      "urls": [
+        {
+          "url": "https://www.meta.com/",
+          "allowed_for_star": true
+        }
+      ]
+    },
+    {
+      "domain": "www.whatsapp.com",
+      "status": 200,
+      "robots_found": true,
+      "collection_notice": true,
+      "star_rules": [
+        "Disallow: /*cursor=",
+        "Disallow: /*fb_comment_id=",
+        "Disallow: /ajax/",
+        "Disallow: /tealium/",
+        "Disallow: /intern/",
+        "Disallow: /internal/",
+        "Disallow: /login/",
+        "Disallow: /oidc/callback/",
+        "Disallow: /*.php",
+        "Disallow: /android/third_party",
+        "Disallow: /settings"
+      ],
+      "urls": [
+        {
+          "url": "https://www.whatsapp.com/",
+          "allowed_for_star": true
+        }
+      ]
+    }
+  ]
+}
