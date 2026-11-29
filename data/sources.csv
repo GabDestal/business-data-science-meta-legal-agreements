@@ -1,0 +1,3 @@
+id,title,product,doc_type,url,local_file,retrieved_at,saved_by,notes
+fb-terms,Facebook Terms of Service,Facebook,terms,https://mbasic.facebook.com/legal/terms/plain_text_terms/,,,,seed page; save manually (robots.txt disallows crawling)
+fb-privacy-policy,Meta Privacy Policy,Facebook,privacy,https://mbasic.facebook.com/privacy/policy/printable/version/26776488768644674/,,,,seed page; save manually (robots.txt disallows crawling)
