@@ -1,0 +1,11 @@
+# Pinned versions. ML dependencies (embeddings, vector index, transformers, gradio)
+# are added in the RAG / classifier / app PRs once the lab notebook stack is confirmed.
+
+# --- data collection (src/collect) ---
+beautifulsoup4==4.12.3
+lxml==5.3.0
+pypdf==5.1.0
+requests==2.32.3
+
+# --- dev ---
+pytest==8.3.3
