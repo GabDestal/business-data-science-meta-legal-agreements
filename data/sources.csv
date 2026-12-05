@@ -1,3 +1,17 @@
-id,title,product,doc_type,url,local_file,retrieved_at,saved_by,notes
-fb-terms,Facebook Terms of Service,Facebook,terms,https://mbasic.facebook.com/legal/terms/plain_text_terms/,,,,seed page; save manually (robots.txt disallows crawling)
-fb-privacy-policy,Meta Privacy Policy,Facebook,privacy,https://mbasic.facebook.com/privacy/policy/printable/version/26776488768644674/,,,,seed page; save manually (robots.txt disallows crawling)
+id;title;product;doc_type;url;local_file;retrieved_at;saved_by;notes
+fb-terms;Facebook Terms of Service;Facebook;terms;https://mbasic.facebook.com/legal/terms/plain_text_terms/;fb-terms.html;5 dec 2026;capucine;"seed page; save manually (robots.txt disallows crawling)"
+fb-privacy-policy;Meta Privacy Policy;Facebook;privacy;https://mbasic.facebook.com/privacy/policy/printable/version/26776488768644674/;fb-privacy-policy.html;5 dec 2026;capucine;"seed page; save manually (robots.txt disallows crawling)"
+fb-cookies-policy;Meta Cookies Policy;Facebook;policy;https://www.facebook.com/policies/cookies/;fb-cookies-policy.html;5 dec 2026;capucine;"discovered from policy links; save manually (robots.txt disallows crawling)"
+fb-community-standards;Community Standards;Facebook;policy;https://www.facebook.com/communitystandards;fb-community-standarts.html;5 dec 2026;capucine;"discovered from policy links; save manually (robots.txt disallows crawling)"
+meta-transparency-community-standards;Community Standards (Transparency Center);Meta;policy;https://transparency.meta.com/policies/community-standards/;meta-transparency-community-standards.html;5 dec 2026;capucine;"discovered from policy links; save manually (robots.txt disallows crawling)"
+meta-products-list;Meta Products List;Meta;legal;https://www.facebook.com/legal/meta-products;meta-products-list.html;5 dec 2026;capucine;"discovered from policy links; save manually (robots.txt disallows crawling)"
+meta-companies;Meta Companies;Meta;legal;https://www.facebook.com/legal/meta-companies;meta-companies.html;5 dec 2026;capucine;"discovered from policy links; save manually (robots.txt disallows crawling)"
+meta-company-products;Meta Company Products;Meta;legal;https://www.facebook.com/legal/meta-company-products;meta-company-products.html;5 dec 2026;capucine;"discovered from policy links; save manually (robots.txt disallows crawling)"
+fb-commercial-terms;Commercial Terms;Facebook;terms;https://www.facebook.com/legal/commercial_terms;;;;"discovered from policy links; save manually (robots.txt disallows crawling)"
+fb-no-ads-terms;No Ads Terms;Facebook;terms;https://www.facebook.com/legal/no_ads_terms;fb-no-ads-terms.html;5 dec 2026;capucine;"discovered from policy links; save manually (robots.txt disallows crawling)"
+meta-eu-ai-terms;Meta AI Terms (EU);Meta;terms;https://www.facebook.com/legal/eu-ai-terms;meta-eu-ai-terms.html;5 dec 2026;capucine;"discovered from policy links; save manually (robots.txt disallows crawling)"
+fb-avatars-terms;Avatar Terms;Facebook;terms;https://www.facebook.com/legal/avatars_terms;;;;"discovered from policy links; save manually (robots.txt disallows crawling)"
+fb-music-guidelines;Music Guidelines;Facebook;policy;https://www.facebook.com/legal/music_guidelines;;;;"discovered from policy links; save manually (robots.txt disallows crawling)"
+fb-commerce-policies;Commerce Policies;Facebook;policy;https://www.facebook.com/policies/commerce;;;;"discovered from policy links; save manually (robots.txt disallows crawling)"
+fb-eecc-contract-summary;EU EECC Contract Summary;Facebook;legal;https://www.facebook.com/legal/terms/eecc/contract_summary;;;;"discovered from policy links; save manually (robots.txt disallows crawling)"
+fb-eecc-flyout;EU EECC Flyout;Facebook;legal;https://www.facebook.com/legal/terms/eecc/flyout;;;;"discovered from policy links; save manually (robots.txt disallows crawling)"
