@@ -1,4 +1,4 @@
-# robots.txt check (2026-11-29T20:53:27+00:00)
+# robots.txt check (2026-12-05T19:53:05+00:00)
 
 User agent evaluated: `*` (generic crawler). Fetcher UA: `understand-better-robots-check/0.1 (university project; robots.txt only)`.
 
