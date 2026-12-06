@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import os
 from pathlib import Path
-
+import spaces
 import gradio as gr
 
 from src.collect.sources import REPO_ROOT
@@ -37,7 +37,7 @@ def format_chunks(chunks: list[dict]) -> str:
         blocks.append(f"{header}\n\n{text}{link_line}")
     return "\n\n---\n\n".join(blocks)
 
-
+@spaces.GPU(duration=30)
 def handle_query(question: str, top_k: int, min_similarity: float, interpret_with_ai: bool, progress=gr.Progress()):
     if not question or not question.strip():
         yield "Please enter a question.", "", ""
