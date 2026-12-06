@@ -81,30 +81,28 @@ class PolicyRAG:
         )
         label = scope_info["label"]
         conf = scope_info["confidence"]
-
-        if not chunks or top_sim < self.min_similarity:
-            if label == "5. Out of scope":
-                summary = (
-                    f"Outside the scope of Meta's published legal and policy documents "
-                    f"(**{label}**, confidence `{conf:.2f}`). "
-                    f"Top retrieval similarity was `{top_sim:.3f}` (threshold: `{self.min_similarity:.3f}`)."
-                )
-                return {
-                                "summary": summary,
-                                "abstained": True,
-                                "fallback_used": True,
-                                "scope_label": label,
-                                "scope_confidence": conf,
-                                "scope_probs": scope_info.get("probs", {}),
-                                "top_similarity": top_sim,
-                                "chunks": [],
-                            }
-            else:
-                summary = (
-                    f"No high-confidence policy match found (top similarity `{top_sim:.3f}` < "
-                    f"`{self.min_similarity:.3f}`). Routed to **{label}** (confidence `{conf:.2f}`) "
-                    f"for targeted review."
-                )
+        if label == "5. Out of scope":
+                        summary = (
+                            f"Outside the scope of Meta's published legal and policy documents "
+                            f"(**{label}**, confidence `{conf:.2f}`). "
+                            f"Top retrieval similarity was `{top_sim:.3f}` (threshold: `{self.min_similarity:.3f}`)."
+                        )
+                        return {
+                            "summary": summary,
+                            "abstained": True,
+                            "fallback_used": True,
+                            "scope_label": label,
+                            "scope_confidence": conf,
+                            "scope_probs": scope_info.get("probs", {}),
+                            "top_similarity": top_sim,
+                            "chunks": [],
+                        }
+        elif not chunks or top_sim < self.min_similarity:
+            summary = (
+                f"No high-confidence policy match found (top similarity `{top_sim:.3f}` < "
+                f"`{self.min_similarity:.3f}`). Routed to **{label}** (confidence `{conf:.2f}`) "
+                f"for targeted review."
+            )
 
             return {
                 "summary": summary,
@@ -116,20 +114,20 @@ class PolicyRAG:
                 "top_similarity": top_sim,
                 "chunks": chunks,
             }
-
-        str1=f"Found **{len(chunks)}** matching policy passage(s)"
-        str2 = ""
-            # f"(top similarity: `{top_sim:.3f}` | scope triage: **{label}**, `{conf:.2f}`)."
-        if interpret_with_ai:
-            str2 = interpret_with_llm(query, chunks, label)
-        summary = str1+"\n"+str2
-        return {
-            "summary": summary,
-            "abstained": False,
-            "fallback_used": False,
-            "scope_label": label,
-            "scope_confidence": conf,
-            "scope_probs": scope_info.get("probs", {}),
-            "top_similarity": top_sim,
-            "chunks": chunks,
-        }
+        else: 
+            str1=f"Found **{len(chunks)}** matching policy passage(s)"
+            str2 = ""
+                # f"(top similarity: `{top_sim:.3f}` | scope triage: **{label}**, `{conf:.2f}`)."
+            if interpret_with_ai:
+                str2 = interpret_with_llm(query, chunks, label)
+            summary = str1+"\n"+str2
+            return {
+                "summary": summary,
+                "abstained": False,
+                "fallback_used": False,
+                "scope_label": label,
+                "scope_confidence": conf,
+                "scope_probs": scope_info.get("probs", {}),
+                "top_similarity": top_sim,
+                "chunks": chunks,
+            }
