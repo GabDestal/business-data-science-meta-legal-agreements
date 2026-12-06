@@ -23,3 +23,6 @@ data/index/
 Thumbs.db
 .vscode/
 .idea/
+
+data/eval/domain_classifier.joblib
+data/eval/scope_classifier.joblib
