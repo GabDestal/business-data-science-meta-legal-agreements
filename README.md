@@ -1,5 +1,15 @@
 # Understand better: an assistant for Meta's legal agreements
 
+---
+title: Meta Legal & Policy RAG & Scope Classifier
+emoji: 📜
+colorFrom: blue
+colorTo: indigo
+sdk: gradio
+app_file: app.py
+pinned: false
+---
+
 An AI assistant that explains Meta's Terms of Service, Privacy Policy and the policy pages they link to.
 
 **Pipeline**
