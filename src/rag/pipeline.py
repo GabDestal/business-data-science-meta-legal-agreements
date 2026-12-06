@@ -89,6 +89,16 @@ class PolicyRAG:
                     f"(**{label}**, confidence `{conf:.2f}`). "
                     f"Top retrieval similarity was `{top_sim:.3f}` (threshold: `{self.min_similarity:.3f}`)."
                 )
+                return {
+                                "summary": summary,
+                                "abstained": True,
+                                "fallback_used": True,
+                                "scope_label": label,
+                                "scope_confidence": conf,
+                                "scope_probs": scope_info.get("probs", {}),
+                                "top_similarity": top_sim,
+                                "chunks": [],
+                            }
             else:
                 summary = (
                     f"No high-confidence policy match found (top similarity `{top_sim:.3f}` < "

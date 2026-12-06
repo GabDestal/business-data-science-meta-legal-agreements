@@ -94,12 +94,8 @@ with gr.Blocks(title="Meta Legal & Policy Lookup") as demo:
     summary_out = gr.Markdown(label="Summary")
     chunks_out = gr.Markdown(label="Matching Policy Passages")
 
-    ask_btn.click(
-        fn=handle_query,
-        inputs=[question_in, top_k_in, sim_in, ai_interpretation],
-        outputs=[status_out, summary_out, chunks_out],
-    )
-    question_in.submit(
+    gr.on(
+        triggers=[ask_btn.click, question_in.submit],
         fn=handle_query,
         inputs=[question_in, top_k_in, sim_in, ai_interpretation],
         outputs=[status_out, summary_out, chunks_out],
