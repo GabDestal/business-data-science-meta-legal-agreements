@@ -17,7 +17,7 @@ SCOPE_MODEL_ID = os.getenv(
 
 rag_pipeline = PolicyRAG(
     index_path=Path(os.getenv("GEMMA_INDEX_PATH", str(INDEX_PATH))),
-    scope_model_id=SCOPE_MODEL_ID,
+    scope_model_id="georgerieh/meta-scope-minilm",
     min_similarity=float(os.getenv("MIN_SIMILARITY", "0.25")),
 )
 
