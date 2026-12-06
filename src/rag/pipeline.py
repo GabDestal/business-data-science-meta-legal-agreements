@@ -68,7 +68,7 @@ class PolicyRAG:
         )
 
     def retrieve(self, query: str, top_k: int = 3) -> list[dict[str, Any]]:
-        return self.retriever.retrieve(query, top_k=top_k)
+        return self.retriever.retrieve(query, top_k=top_k, min_similarity=self.min_similarity)
 
     def ask(self, query: str, top_k: int = 3, interpret_with_ai=True) -> dict[str, Any]:
         chunks = self.retrieve(query, top_k=top_k)
