@@ -21,6 +21,7 @@ from sklearn.metrics import (
 )
 
 from src.collect.sources import REPO_ROOT
+from openai import OpenAI
 
 DATA_PATH = REPO_ROOT / "data" / "eval" / "scope_data.jsonl"
 MODEL_PATH = REPO_ROOT / "data" / "eval" / "scope_classifier.joblib"
@@ -76,7 +77,6 @@ def call_llm(messages: list[dict[str, str]], model: str) -> str:
     if not api_key:
         raise RuntimeError("Set OPENROUTER_API_KEY before running LLM baselines.")
 
-    from openai import OpenAI
 
     client = OpenAI(
         base_url="https://openrouter.ai/api/v1",

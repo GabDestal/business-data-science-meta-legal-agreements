@@ -1,4 +1,4 @@
-"""Evaluate PolicyRAG against Base Model and Plain Prompt baselines on 20 questions.
+"""Evaluate PolicyRAG against Base Model and Plain Prompt baselines.
 
 Modes compared:
   1. rag: retrieval + abstention/fallback + cited generation
@@ -84,18 +84,45 @@ def call_openrouter(
     return (resp.choices[0].message.content or "").strip()
 
 
+def _chunk_field(chunk: Any, *names: str) -> str:
+    for name in names:
+        if isinstance(chunk, dict) and chunk.get(name):
+            return str(chunk[name])
+        if hasattr(chunk, name) and getattr(chunk, name):
+            return str(getattr(chunk, name))
+    return ""
+
+
 def retrieval_hit(chunks: list[Any], item: dict[str, Any]) -> bool | None:
     if not item.get("answerable", True):
         return None
-    exp_doc = (item.get("expected_doc_id") or "").strip().lower()
-    exp_sec = (item.get("expected_section_substring") or "").strip().lower()
-    if not exp_doc and not exp_sec:
+
+    exp_chunk_ids = [
+        str(cid).strip().lower()
+        for cid in (item.get("expected_chunk_ids") or [])
+        if str(cid).strip()
+    ]
+    exp_doc = str(item.get("doc_id") or item.get("expected_doc_id") or "").strip().lower()
+    exp_sec = str(
+        item.get("expected_section") or item.get("expected_section_substring") or ""
+    ).strip().lower()
+
+    if not exp_chunk_ids and not exp_doc and not exp_sec:
         return None
+
     for c in chunks:
-        doc_ok = (not exp_doc) or (exp_doc in (c.doc_id or "").lower())
-        sec_ok = (not exp_sec) or (exp_sec in (c.section or "").lower())
-        if doc_ok and sec_ok:
+        cid = _chunk_field(c, "chunk_id", "id").lower()
+        doc_id = _chunk_field(c, "doc_id", "label_doc_id").lower()
+        section = _chunk_field(c, "section").lower()
+
+        if exp_chunk_ids and cid and cid in exp_chunk_ids:
             return True
+
+        doc_ok = (not exp_doc) or (exp_doc in doc_id) or (exp_doc in cid)
+        sec_ok = (not exp_sec) or (exp_sec in section)
+        if (exp_doc or exp_sec) and doc_ok and sec_ok:
+            return True
+
     return False
 
 
@@ -117,6 +144,7 @@ def main() -> None:
     for item in items:
         q = item["question"]
         answerable = bool(item.get("answerable", True))
+        qid = item.get("query_id") or item.get("id", "")
 
         # 1. RAG system
         chunks = rag.retrieve(q, top_k=args.top_k)
@@ -147,10 +175,15 @@ def main() -> None:
 
         records.append(
             {
-                "id": item.get("id", ""),
+                "query_id": qid,
                 "answerable": answerable,
                 "question": q,
+                "doc_id": item.get("doc_id", ""),
+                "expected_section": item.get("expected_section", ""),
+                "expected_chunk_ids": item.get("expected_chunk_ids", []),
+                "url": item.get("url", ""),
                 "reference_answer": item.get("reference_answer", ""),
+                "reference_excerpt": item.get("reference_excerpt", ""),
                 "retrieval_hit": hit,
                 "top_similarity": rag_res.get("top_similarity"),
                 "rag_answer": rag_ans,
@@ -176,7 +209,10 @@ def main() -> None:
     unans_items = [r for r in records if not r["answerable"]]
     hits = [r["retrieval_hit"] for r in ans_items if r["retrieval_hit"] is not None]
 
-    print(f"\n=== Summary (n={len(records)}: {len(ans_items)} answerable, {len(unans_items)} unanswerable) ===")
+    print(
+        f"\n=== Summary (n={len(records)}: {len(ans_items)} answerable, "
+        f"{len(unans_items)} unanswerable) ==="
+    )
     if hits:
         print(f"Retrieval hit rate (answerable): {sum(1 for h in hits if h) / len(hits):.4f}")
     if ans_items:

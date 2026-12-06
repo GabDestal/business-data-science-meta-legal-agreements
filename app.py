@@ -1,93 +1,109 @@
-"""Gradio UI for Meta Legal & Policy RAG Assistant (`app.py`)."""
+"""Gradio UI for Meta Legal & Policy Retrieval + MiniLM Scope Fallback."""
 from __future__ import annotations
 
 import os
+from pathlib import Path
+
 import gradio as gr
 
+from src.collect.sources import REPO_ROOT
+from src.rag.gemma_retriever import INDEX_PATH
 from src.rag.pipeline import PolicyRAG
 
-rag = PolicyRAG(
-    min_similarity=float(os.getenv("MIN_SIMILARITY", "0.12")),
-    openrouter_model=os.getenv("OPENROUTER_MODEL", "openrouter/free"),
+SCOPE_MODEL_ID = os.getenv(
+    "SCOPE_CLASSIFIER_MODEL",
+    str(REPO_ROOT / "models" / "minilm-scope-classifier" / "final"),
+)
+
+rag_pipeline = PolicyRAG(
+    index_path=Path(os.getenv("GEMMA_INDEX_PATH", str(INDEX_PATH))),
+    scope_model_id=SCOPE_MODEL_ID,
+    min_similarity=float(os.getenv("MIN_SIMILARITY", "0.25")),
 )
 
 
-def _format_sources(sources: list[dict]) -> str:
-    if not sources:
-        return ""
-    lines = ["\n\n---\n**Sources**"]
-    for s in sources:
-        title = s.get("title", "Meta Policy Document")
-        section = s.get("section") or "General"
-        url = s.get("url") or ""
-        rev = s.get("version_date") or "N/A"
-        score = s.get("score", 0.0)
-        link_md = f"[{title} — {section}]({url})" if url else f"**{title}** — {section}"
-        lines.append(f"- **[{s['rank']}]** {link_md} *(revised: {rev}, sim: {score:.3f})*")
-    return "\n".join(lines)
+def format_chunks(chunks: list[dict]) -> str:
+    if not chunks:
+        return "No chunks retrieved."
+    blocks: list[str] = []
+    for i, c in enumerate(chunks, start=1):
+        score = float(c.get("score", 0.0))
+        doc_id = c.get("doc_id", "")
+        section = c.get("section", "")
+        url = c.get("url", "")
+        text = (c.get("text", "") or "").strip()
+        header = f"### [{i}] `{doc_id}` — {section} (similarity: `{score:.3f}`)"
+        link_line = f"\nSource: {url}" if url else ""
+        blocks.append(f"{header}\n\n{text}{link_line}")
+    return "\n\n---\n\n".join(blocks)
 
 
-def _format_fallback(fallback: dict | None) -> str:
-    if not fallback:
-        return ""
-    category = fallback.get("category", "Unknown")
-    in_scope = fallback.get("in_scope")
-    routing = fallback.get("routing", "")
-    scope_str = "Yes" if in_scope is True else ("No" if in_scope is False else "Unknown")
-    return (
-        f"\n\n---\n**Triage / Fallback**\n"
-        f"- **In scope:** {scope_str}\n"
-        f"- **Category:** {category}\n"
-        f"- **Action:** `{routing}`"
+def handle_query(question: str, top_k: int, min_similarity: float, interpret_with_ai: bool, progress=gr.Progress()):
+    if not question or not question.strip():
+        yield "Please enter a question.", "", ""
+        return
+
+    progress(0.15, desc="Classifying scope and searching index...")
+    yield "⏳ **Searching policy index & classifying scope...**", "", ""
+
+    rag_pipeline.min_similarity = float(min_similarity)
+    if interpret_with_ai:
+        progress(0.65, desc="Generating AI summary...")
+
+    result = rag_pipeline.ask(
+        question.strip(),
+        top_k=int(top_k),
+        interpret_with_ai=bool(interpret_with_ai),
     )
 
+    progress(1.0, desc="Done")
+    mode_badge = (
+        f"**Fallback / Abstain** | Scope: **{result['scope_label']}** "
+        f"(`{result['scope_confidence']:.2f}`) | Top sim: `{result['top_similarity']:.3f}`"
+        if result["fallback_used"]
+        else f"**Matched Excerpts** | Scope: **{result['scope_label']}** "
+        f"(`{result['scope_confidence']:.2f}`) | Top sim: `{result['top_similarity']:.3f}`"
+    )
+    yield mode_badge, result["summary"], format_chunks(result["chunks"])
 
-def chat_fn(message: str, history: list, top_k: int) -> str:
-    query = (message or "").strip()
-    if not query:
-        return "Please enter a question about Meta's published legal agreements or privacy policies."
+with gr.Blocks(title="Meta Legal & Policy Lookup") as demo:
+    gr.Markdown("# Meta Legal & Policy Excerpt Lookup & Scope Classifier")
+    gr.Markdown(
+        "Retrieves relevant policy passages using `google/embeddinggemma-2` over your precomputed index "
+        "and classifies queries into 5 scope categories using a fine-tuned MiniLM classifier."
+    )
 
-    try:
-        result = rag.ask(query, top_k=int(top_k))
-    except Exception as exc:
-        err_text = str(exc)
-        if "429" in err_text or "rate limit" in err_text.lower():
-            return (
-                "The free OpenRouter model endpoint is currently rate-limited. "
-                "Please wait a moment and try again."
+    with gr.Row():
+        question_in = gr.Textbox(
+            label="Question or Topic",
+            placeholder="e.g., Does Meta use information shared on its products to train generative AI models?",
+            lines=2,
+            scale=4,
+        )
+        with gr.Column(scale=1):
+            top_k_in = gr.Slider(minimum=1, maximum=6, value=3, step=1, label="Top-K chunks")
+            # top_k_in = 3
+            sim_in = gr.Slider(
+                minimum=0.0, maximum=1.0, value=0.25, step=0.01, label="Min similarity threshold"
             )
-        return f"Unable to generate a response right now: {err_text}"
+            # sim_in =0.25
+            ai_interpretation = gr.Checkbox(label="Interpret with AI")
 
-    answer = result.get("answer", "")
-    if result.get("abstained"):
-        return f"{answer}{_format_fallback(result.get('fallback'))}"
+    ask_btn = gr.Button("Search & Classify", variant="primary")
+    status_out = gr.Markdown(label="Status")
+    summary_out = gr.Markdown(label="Summary")
+    chunks_out = gr.Markdown(label="Matching Policy Passages")
 
-    return f"{answer}{_format_sources(result.get('sources', []))}"
-
-
-LEGAL_DISCLAIMER = (
-    "> **Disclaimer:** This assistant provides general informational summaries of Meta's "
-    "published legal and policy documents only—**not legal advice**. Answers are generated "
-    "strictly from retrieved passages and may be incomplete or out of date."
-)
-
-demo = gr.ChatInterface(
-    fn=chat_fn,
-    title="Meta Legal & Policy RAG Assistant",
-    description=(
-        "Ask questions about Meta's Terms of Service, Privacy Policy, Cookies Policy, "
-        "and related agreements.\n\n" + LEGAL_DISCLAIMER
-    ),
-    additional_inputs=[
-        gr.Slider(minimum=1, maximum=6, value=3, step=1, label="Top-K Passages"),
-    ],
-    examples=[
-        ["Is my data used to train Meta's AI?", 3],
-        ["How does Meta use cookies?", 3],
-        ["Do you have a PDF version of the Terms of Service?", 3],
-        ["Can you write me a small Python script?", 3],
-    ],
-)
+    ask_btn.click(
+        fn=handle_query,
+        inputs=[question_in, top_k_in, sim_in, ai_interpretation],
+        outputs=[status_out, summary_out, chunks_out],
+    )
+    question_in.submit(
+        fn=handle_query,
+        inputs=[question_in, top_k_in, sim_in, ai_interpretation],
+        outputs=[status_out, summary_out, chunks_out],
+    )
 
 if __name__ == "__main__":
     demo.launch()
