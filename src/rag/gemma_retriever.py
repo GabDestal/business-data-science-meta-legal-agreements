@@ -98,7 +98,7 @@ class GemmaChunkRetriever:
         self.doc_embeddings = data["embeddings"]
         self.chunks = json.loads(str(data["chunks_json"]))
 
-    def retrieve(self, query: str, top_k: int = 3) -> list[dict[str, Any]]:
+    def retrieve(self, query: str, top_k: int = 3, min_similarity: float = 0.25) -> list[dict[str, Any]]:
         if self.doc_embeddings is None or not self.chunks:
             raise RuntimeError(f"Chunk index not found at {self.index_path}. Build it first.")
         q_vec = self.encode([query], batch_size=1)[0]
@@ -109,7 +109,8 @@ class GemmaChunkRetriever:
             item = dict(self.chunks[int(idx)])
             item["rank"] = rank
             item["score"] = float(scores[int(idx)])
-            results.append(item)
+            if float(scores[int(idx)]) > min_similarity:
+                results.append(item)
         return results
 
 
