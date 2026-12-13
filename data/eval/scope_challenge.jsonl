@@ -1,0 +1,50 @@
+{"id": "c-001", "split": "challenge", "text": "hey does the fb app track what i do on other apps on my phone??", "label": "1. Data collection"}
+{"id": "c-002", "split": "challenge", "text": "When I use the Ray-Ban Meta glasses, what does Meta record?", "label": "1. Data collection"}
+{"id": "c-003", "split": "challenge", "text": "how long r my deleted msgs stored on their servers", "label": "1. Data collection"}
+{"id": "c-004", "split": "challenge", "text": "Is Meta collecting my keystrokes?", "label": "1. Data collection"}
+{"id": "c-005", "split": "challenge", "text": "What do they know about me if I just browse Instagram without logging in?", "label": "1. Data collection"}
+{"id": "c-006", "split": "challenge", "text": "Do they keep a record of every ad I've ever clicked?", "label": "1. Data collection"}
+{"id": "c-007", "split": "challenge", "text": "Does Messenger collect info about my calls, like duration?", "label": "1. Data collection"}
+{"id": "c-008", "split": "challenge", "text": "what does meta learn from my likes and follows", "label": "1. Data collection"}
+{"id": "c-009", "split": "challenge", "text": "Is information about my device's operating system stored?", "label": "1. Data collection"}
+{"id": "c-010", "split": "challenge", "text": "Does Meta get information about me when a friend uploads their contacts?", "label": "1. Data collection"}
+{"id": "c-011", "split": "challenge", "text": "could my selfies end up training some meta ai model", "label": "2. Data use & sharing"}
+{"id": "c-012", "split": "challenge", "text": "does whatsapp give my number to advertisers", "label": "2. Data use & sharing"}
+{"id": "c-013", "split": "challenge", "text": "Will the police get my chats if they ask Meta?", "label": "2. Data use & sharing"}
+{"id": "c-014", "split": "challenge", "text": "Why do ads follow me from Instagram to Facebook?", "label": "2. Data use & sharing"}
+{"id": "c-015", "split": "challenge", "text": "Does Meta hand over my data to the US government?", "label": "2. Data use & sharing"}
+{"id": "c-016", "split": "challenge", "text": "Do brands I follow get my personal details?", "label": "2. Data use & sharing"}
+{"id": "c-017", "split": "challenge", "text": "Is the stuff I ask Meta AI used to improve it?", "label": "2. Data use & sharing"}
+{"id": "c-018", "split": "challenge", "text": "Does Meta share anything with Spotify when I link my account?", "label": "2. Data use & sharing"}
+{"id": "c-019", "split": "challenge", "text": "Are my Facebook likes used to show me political ads?", "label": "2. Data use & sharing"}
+{"id": "c-020", "split": "challenge", "text": "Can Meta sell my data if the company goes bankrupt?", "label": "2. Data use & sharing"}
+{"id": "c-021", "split": "challenge", "text": "i want meta to forget me completely, how", "label": "3. User rights & controls"}
+{"id": "c-022", "split": "challenge", "text": "how do I say no to AI training on my posts in the EU", "label": "3. User rights & controls"}
+{"id": "c-023", "split": "challenge", "text": "Where do I complain if Meta ignores my data request?", "label": "3. User rights & controls"}
+{"id": "c-024", "split": "challenge", "text": "Can I see the list of advertisers that have my info?", "label": "3. User rights & controls"}
+{"id": "c-025", "split": "challenge", "text": "Is there a way to stop off-Facebook tracking?", "label": "3. User rights & controls"}
+{"id": "c-026", "split": "challenge", "text": "How do I get all my Instagram photos back in one download?", "label": "3. User rights & controls"}
+{"id": "c-027", "split": "challenge", "text": "My teen is on Instagram, what can I control?", "label": "3. User rights & controls"}
+{"id": "c-028", "split": "challenge", "text": "How do I turn off ad personalization based on partner data?", "label": "3. User rights & controls"}
+{"id": "c-029", "split": "challenge", "text": "Can I object to Meta using my data for research?", "label": "3. User rights & controls"}
+{"id": "c-030", "split": "challenge", "text": "how to remove my number from whatsapp search", "label": "3. User rights & controls"}
+{"id": "c-031", "split": "challenge", "text": "if i post my art on insta does meta own it now", "label": "4. Content & account terms"}
+{"id": "c-032", "split": "challenge", "text": "Can they ban me without warning?", "label": "4. Content & account terms"}
+{"id": "c-033", "split": "challenge", "text": "Is it legal to scrape Facebook pages for my research project?", "label": "4. Content & account terms"}
+{"id": "c-034", "split": "challenge", "text": "Who is liable if someone steals my content on Instagram?", "label": "4. Content & account terms"}
+{"id": "c-035", "split": "challenge", "text": "Can I use a bot to auto-reply to Facebook comments?", "label": "4. Content & account terms"}
+{"id": "c-036", "split": "challenge", "text": "Are there rules on what I can say about elections?", "label": "4. Content & account terms"}
+{"id": "c-037", "split": "challenge", "text": "Can I post a movie clip on my Reels?", "label": "4. Content & account terms"}
+{"id": "c-038", "split": "challenge", "text": "What happens to the content I made with Meta AI if I delete my account?", "label": "4. Content & account terms"}
+{"id": "c-039", "split": "challenge", "text": "Do I have to be 13 to use Instagram?", "label": "4. Content & account terms"}
+{"id": "c-040", "split": "challenge", "text": "Can Meta change the rules without asking me?", "label": "4. Content & account terms"}
+{"id": "c-041", "split": "challenge", "text": "Can you recommend a good Italian restaurant near the Eiffel Tower?", "label": "5. Out of scope"}
+{"id": "c-042", "split": "challenge", "text": "What's the score of the PSG match?", "label": "5. Out of scope"}
+{"id": "c-043", "split": "challenge", "text": "How do I delete my Google account?", "label": "5. Out of scope"}
+{"id": "c-044", "split": "challenge", "text": "What is X's (Twitter) policy on hate speech?", "label": "5. Out of scope"}
+{"id": "c-045", "split": "challenge", "text": "How much did Meta pay for Instagram?", "label": "5. Out of scope"}
+{"id": "c-046", "split": "challenge", "text": "How do I add a link to my Instagram bio?", "label": "5. Out of scope"}
+{"id": "c-047", "split": "challenge", "text": "write an email to my landlord about a broken heater", "label": "5. Out of scope"}
+{"id": "c-048", "split": "challenge", "text": "What is the best Meta Quest game?", "label": "5. Out of scope"}
+{"id": "c-049", "split": "challenge", "text": "Explain the difference between RAG and fine-tuning.", "label": "5. Out of scope"}
+{"id": "c-050", "split": "challenge", "text": "How do I change my WhatsApp ringtone?", "label": "5. Out of scope"}
