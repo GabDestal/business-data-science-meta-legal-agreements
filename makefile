@@ -1,58 +1,49 @@
-.PHONY: help run docker-build docker-run test clean venv install lint format tree
+.PHONY: help install collect index scope-data train-classifier eval-classifier eval-retrieval eval-rag app test clean
 
-TAG ?= graph-api:dev
+PY ?= python
 
 help:
-	@echo "Commands:"
-	@echo "  make venv            Create local virtualenv (.venv)"
-	@echo "  make install         Install requirements into .venv"
-	@echo "  make run             Run FastAPI (uvicorn) on :8000"
-	@echo "  make docker-build    Build Docker image (TAG=$(TAG))"
-	@echo "  make docker-run      Start the Docker Compose stack"
-	@echo "  make docker-run-bare Start the Docker Compose stack without build"
-	@echo "  make test            Run pytest suite"
-	@echo "  make lint            Run pylint"
-	@echo "  make format          Run black code formatter"
-	@echo "  make clean           Remove caches and temp files"
-	@echo "  make tree            Show project tree (depth 3)"
+	@echo "Reproduce the project end to end (see README):"
+	@echo "  make install           Install requirements"
+	@echo "  make collect           Parse saved HTML snapshots -> data/processed/docs.jsonl"
+	@echo "  make index             Embed chunks with EmbeddingGemma -> data/processed/gemma2_chunk_index.npz"
+	@echo "  make scope-data        Build scope dataset from TSV -> data/eval/scope_*.jsonl"
+	@echo "  make train-classifier  Fine-tune MiniLM -> models/, results/classifier_minilm.json"
+	@echo "  make eval-classifier   MiniLM vs baselines -> results/classifier_baselines.md (needs OPENROUTER_API_KEY, or SKIP_LLM=1)"
+	@echo "  make eval-retrieval    Retrieval Recall@k / MRR on the RAG test set"
+	@echo "  make eval-rag          RAG vs base model vs plain prompt (needs OPENROUTER_API_KEY)"
+	@echo "  make app               Run the Gradio app locally"
+	@echo "  make test              Run the offline test suite"
 
-venv:
-	@if [ ! -d ".venv" ]; then \
-		python3 -m venv .venv; \
-		. .venv/bin/activate && pip install --upgrade pip; \
-		echo "Created .venv"; \
-	else echo ".venv already exists"; fi
-	@echo "To activate: source .venv/bin/activate"
+install:
+	$(PY) -m pip install -r requirements.txt
 
-install: venv
-	@. .venv/bin/activate && pip install -r requirements.txt
+collect:
+	$(PY) -m src.collect.parse
 
-run:
-	@. .venv/bin/activate && uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+index:
+	$(PY) -m src.rag.gemma_retriever --build-index
 
-docker-build:
-	docker compose build
+scope-data:
+	$(PY) -m src.eval.build_scope_data
 
-docker-run:
-	docker compose up --build
+train-classifier: scope-data
+	$(PY) -m src.classifier.train_minilm_classifier
 
-docker-run-bare:
-	docker compose up
+eval-classifier:
+	$(PY) -m src.eval.eval_classifier_baselines $(if $(SKIP_LLM),--skip-llm,)
+
+eval-retrieval:
+	$(PY) -m src.eval.eval_retrieval
+
+eval-rag:
+	$(PY) -m src.eval.eval_rag_baselines
+
+app:
+	$(PY) app.py
 
 test:
-	@. .venv/bin/activate && pytest -q --cov=app --cov-report=term-missing
-
-lint:
-	PYTHONPATH=. .venv/bin/pylint app/ scripts/
-
-format:
-	@. .venv/bin/activate && black app -l 120
+	$(PY) -m pytest -q
 
 clean:
 	find . -type d -name "__pycache__" -prune -exec rm -rf {} \; || true
-	find . -type f -name "*.pyc" -delete || true
-
-tree:
-	@if command -v tree >/dev/null 2>&1; then \
-		tree -L 3 -I "node_modules|dist|.git|.venv|__pycache__"; \
-	else find . -maxdepth 3 -type d -not -path '*/\.*' | sort; fi

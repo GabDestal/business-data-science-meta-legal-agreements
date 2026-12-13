@@ -1,6 +1,6 @@
 """Offline tests for src/collect (synthetic HTML, no network)."""
 from src.collect.links import extract_links, is_candidate
-from src.collect.parse import parse_html, parse_source
+from src.collect.parse import extract_sections, parse_source
 from src.collect.robots_check import analyse
 
 HTML = """
@@ -24,11 +24,10 @@ HTML = """
 
 
 def test_parse_html_keeps_heading_paths():
-    title, sections = parse_html(HTML)
+    sections = extract_sections(HTML, page_title="Privacy Policy | Example")
     names = [n for n, _ in sections]
-    assert title == "Privacy Policy | Example"
     assert names == [
-        "",
+        "Privacy Policy | Example",  # untitled lead section is named after the page
         "Privacy Policy > What information do we collect?",
         "Privacy Policy > What information do we collect? > Your activity",
         "Privacy Policy > How do we use your information?",
@@ -44,7 +43,7 @@ def test_parse_source_record_schema(tmp_path):
            "local_file": "p.html", "retrieved_at": "2026-11-29"}
     recs = parse_source(row, raw_dir=tmp_path)
     assert recs[0]["id"] == "doc#000"
-    assert recs[0]["section"] == "Meta Privacy Policy"  # untitled lead section falls back to title
+    assert recs[0]["section"] == "Privacy Policy | Example"  # untitled lead section uses the page <title>
     assert set(recs[0]) == {"id", "doc_id", "title", "url", "section", "text", "retrieved_at"}
 
 
