@@ -83,8 +83,8 @@
   },
   "test": {
     "n": 60,
-    "accuracy": 0.95,
-    "macro_f1": 0.9497,
+    "accuracy": 0.9167,
+    "macro_f1": 0.9163,
     "confusion_matrix": [
       [
         11,
@@ -117,12 +117,22 @@
       [
         0,
         0,
+        2,
         0,
-        0,
-        12
+        10
       ]
     ],
     "errors": [
+      {
+        "text": "How do I change my Facebook profile picture?",
+        "true": "5. Out of scope",
+        "pred": "3. User rights & controls"
+      },
+      {
+        "text": "How do I make my Instagram reels go viral?",
+        "true": "5. Out of scope",
+        "pred": "3. User rights & controls"
+      },
       {
         "text": "Can Meta use my name and profile picture next to ads?",
         "true": "4. Content & account terms",
@@ -142,8 +152,8 @@
   },
   "challenge": {
     "n": 50,
-    "accuracy": 0.9,
-    "macro_f1": 0.8966,
+    "accuracy": 0.92,
+    "macro_f1": 0.9183,
     "confusion_matrix": [
       [
         10,
@@ -176,9 +186,9 @@
       [
         0,
         0,
-        2,
         1,
-        7
+        1,
+        8
       ]
     ],
     "errors": [
@@ -201,11 +211,6 @@
         "text": "What is X's (Twitter) policy on hate speech?",
         "true": "5. Out of scope",
         "pred": "4. Content & account terms"
-      },
-      {
-        "text": "write an email to my landlord about a broken heater",
-        "true": "5. Out of scope",
-        "pred": "3. User rights & controls"
       }
     ]
   }

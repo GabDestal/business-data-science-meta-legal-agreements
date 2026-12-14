@@ -17,11 +17,12 @@ import re
 import time
 from pathlib import Path
 from typing import Any
+import tqdm
 
 from src.collect.sources import REPO_ROOT
 from src.rag.pipeline import PolicyRAG, SYSTEM_PROMPT
 
-DEFAULT_TEST_PATH = REPO_ROOT / "data" / "eval" / "rag_20_test.jsonl"
+DEFAULT_TEST_PATH = REPO_ROOT / "src" / "eval" / "rag_20_test.jsonl"
 DEFAULT_OUT_PATH = REPO_ROOT / "data" / "eval" / "rag_baseline_results.jsonl"
 
 ABSTAIN_PATTERNS = [
@@ -142,7 +143,7 @@ def main() -> None:
     model_name = args.model or rag.openrouter_model
 
     records: list[dict[str, Any]] = []
-    for item in items:
+    for item in tqdm.tqdm(items):
         q = item["question"]
         answerable = bool(item.get("answerable", True))
         qid = item.get("query_id") or item.get("id", "")

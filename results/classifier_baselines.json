@@ -2,13 +2,13 @@
   "metrics": {
     "Fine-tuned MiniLM (ours)": {
       "test": {
-        "accuracy": 0.95,
-        "macro_f1": 0.9497,
+        "accuracy": 0.9167,
+        "macro_f1": 0.9163,
         "in_scope_refused": 0.0208
       },
       "challenge": {
-        "accuracy": 0.9,
-        "macro_f1": 0.8966,
+        "accuracy": 0.92,
+        "macro_f1": 0.9183,
         "in_scope_refused": 0.0
       }
     },
@@ -40,18 +40,18 @@
   "predictions": {
     "test": {
       "Fine-tuned MiniLM (ours)": [
-        "5. Out of scope",
-        "1. Data collection",
-        "5. Out of scope",
-        "2. Data use & sharing",
-        "4. Content & account terms",
-        "5. Out of scope",
-        "1. Data collection",
-        "1. Data collection",
         "3. User rights & controls",
+        "1. Data collection",
         "5. Out of scope",
         "2. Data use & sharing",
         "4. Content & account terms",
+        "5. Out of scope",
+        "1. Data collection",
+        "1. Data collection",
+        "3. User rights & controls",
+        "5. Out of scope",
+        "2. Data use & sharing",
+        "4. Content & account terms",
         "1. Data collection",
         "1. Data collection",
         "3. User rights & controls",
@@ -64,7 +64,7 @@
         "5. Out of scope",
         "2. Data use & sharing",
         "3. User rights & controls",
-        "5. Out of scope",
+        "3. User rights & controls",
         "3. User rights & controls",
         "4. Content & account terms",
         "2. Data use & sharing",
@@ -274,7 +274,7 @@
         "4. Content & account terms",
         "5. Out of scope",
         "5. Out of scope",
-        "3. User rights & controls",
+        "5. Out of scope",
         "5. Out of scope",
         "5. Out of scope",
         "5. Out of scope"

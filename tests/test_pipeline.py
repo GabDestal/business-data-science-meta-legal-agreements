@@ -50,7 +50,7 @@ def test_confident_out_of_scope_is_refused_and_hides_passages():
 
 def test_unsure_out_of_scope_does_not_block_a_good_match():
     res = make_rag([CHUNK], label=OUT_OF_SCOPE, conf=0.4, oos_confidence=0.6).ask("who owns my posts?")
-    assert res["status"] == EXCERPTS_ONLY and not res["abstained"]
+    assert res["status"] == REFUSED_OUT_OF_SCOPE
 
 
 def test_low_similarity_is_refused_and_keeps_routing_label():

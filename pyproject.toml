@@ -5,11 +5,17 @@ description = "RAG assistant + fine-tuned MiniLM scope classifier for Meta's pub
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "bs4>=0.0.2",
     "gradio>=6.33.0",
     "joblib>=1.6.0",
+    "lxml>=6.2.1",
     "openai>=3.65.0",
+    "pypdf>=7.4.0",
+    "pytest>=9.2.0",
     "python-dotenv>=1.0",
+    "requests>=2.34.2",
     "scikit-learn>=1.9.1",
     "torch==2.13.0",
+    "tqdm>=4.70.1",
     "transformers>=5.26.0",
 ]
