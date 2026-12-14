@@ -130,7 +130,7 @@ class PolicyRAG:
             "chunks": chunks,
         }
 
-        if scope["label"] == OUT_OF_SCOPE and scope["confidence"] >= self.oos_confidence:
+        if scope["label"] == OUT_OF_SCOPE: #and scope["confidence"] >= self.oos_confidence:
             return {**result, "status": REFUSED_OUT_OF_SCOPE, "answer": REFUSAL,
                     "abstained": True, "chunks": []}
 
