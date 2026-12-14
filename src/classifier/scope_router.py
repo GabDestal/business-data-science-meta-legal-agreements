@@ -8,19 +8,33 @@ from typing import Any
 import torch
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
-DEFAULT_SCOPE_MODEL = os.getenv(
-    "SCOPE_CLASSIFIER_MODEL",
-    "microsoft/MiniLM-L6-H384-uncased",
-)
+from src.classifier.labels import OUT_OF_SCOPE
+from src.collect.sources import REPO_ROOT
+
+LOCAL_MODEL_DIR = REPO_ROOT / "models" / "minilm-scope-classifier" / "final"
+HUB_MODEL_ID = "georgerieh/meta-scope-minilm"
+
+
+def default_scope_model() -> str:
+    """Env override > locally trained model > published Hub model.
+
+    Never fall back to an un-fine-tuned base checkpoint: its classification head is
+    random, so it would silently return meaningless labels.
+    """
+    if os.getenv("SCOPE_CLASSIFIER_MODEL"):
+        return os.environ["SCOPE_CLASSIFIER_MODEL"]
+    if (LOCAL_MODEL_DIR / "config.json").is_file():
+        return str(LOCAL_MODEL_DIR)
+    return HUB_MODEL_ID
 
 
 class MiniLMScopeClassifier:
     def __init__(
         self,
-        model_id_or_path: str | Path = DEFAULT_SCOPE_MODEL,
+        model_id_or_path: str | Path | None = None,
         device: str | None = None,
     ) -> None:
-        self.model_id = str(model_id_or_path)
+        self.model_id = str(model_id_or_path or default_scope_model())
         self.device = device or ("cuda" if torch.cuda.is_available() else "cpu")
         self.tokenizer = AutoTokenizer.from_pretrained(self.model_id)
         self.model = AutoModelForSequenceClassification.from_pretrained(self.model_id).to(
@@ -31,13 +45,12 @@ class MiniLMScopeClassifier:
     def classify(self, text: str) -> dict[str, Any]:
         cleaned = (text or "").strip()
         if not cleaned:
-            return {"label": "5. Out of scope", "confidence": 0.0, "probs": {}}
+            return {"label": OUT_OF_SCOPE, "confidence": 0.0, "probs": {}}
 
         enc = self.tokenizer(
             cleaned,
             truncation=True,
-            padding=True,
-            max_length=128,
+            max_length=64,
             return_tensors="pt",
         ).to(self.device)
 

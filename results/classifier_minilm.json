@@ -1,0 +1,212 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2 fine-tuned",
+  "hyperparameters": {
+    "epochs": 20,
+    "lr": 0.0001,
+    "batch_size": 16,
+    "seed": 42
+  },
+  "n_train": 280,
+  "val": {
+    "n": 60,
+    "accuracy": 0.9,
+    "macro_f1": 0.8985,
+    "confusion_matrix": [
+      [
+        11,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        9
+      ]
+    ],
+    "errors": [
+      {
+        "text": "How do I recover a deleted file on my computer?",
+        "true": "5. Out of scope",
+        "pred": "3. User rights & controls"
+      },
+      {
+        "text": "How long is deleted content retained in backups?",
+        "true": "1. Data collection",
+        "pred": "4. Content & account terms"
+      },
+      {
+        "text": "How long does it take for my account to be deleted after I request it?",
+        "true": "3. User rights & controls",
+        "pred": "4. Content & account terms"
+      },
+      {
+        "text": "Can Apple see my iMessages?",
+        "true": "5. Out of scope",
+        "pred": "1. Data collection"
+      },
+      {
+        "text": "How does Google use my search history for ads?",
+        "true": "5. Out of scope",
+        "pred": "2. Data use & sharing"
+      },
+      {
+        "text": "What rights do California residents have over their data?",
+        "true": "3. User rights & controls",
+        "pred": "4. Content & account terms"
+      }
+    ]
+  },
+  "test": {
+    "n": 60,
+    "accuracy": 0.95,
+    "macro_f1": 0.9497,
+    "confusion_matrix": [
+      [
+        11,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        10,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        12
+      ]
+    ],
+    "errors": [
+      {
+        "text": "Can Meta use my name and profile picture next to ads?",
+        "true": "4. Content & account terms",
+        "pred": "2. Data use & sharing"
+      },
+      {
+        "text": "What is an Instagram strike?",
+        "true": "4. Content & account terms",
+        "pred": "5. Out of scope"
+      },
+      {
+        "text": "How long does Meta retain my data after I delete my account?",
+        "true": "1. Data collection",
+        "pred": "2. Data use & sharing"
+      }
+    ]
+  },
+  "challenge": {
+    "n": 50,
+    "accuracy": 0.9,
+    "macro_f1": 0.8966,
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        8,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        1,
+        7
+      ]
+    ],
+    "errors": [
+      {
+        "text": "could my selfies end up training some meta ai model",
+        "true": "2. Data use & sharing",
+        "pred": "4. Content & account terms"
+      },
+      {
+        "text": "Will the police get my chats if they ask Meta?",
+        "true": "2. Data use & sharing",
+        "pred": "1. Data collection"
+      },
+      {
+        "text": "How do I delete my Google account?",
+        "true": "5. Out of scope",
+        "pred": "3. User rights & controls"
+      },
+      {
+        "text": "What is X's (Twitter) policy on hate speech?",
+        "true": "5. Out of scope",
+        "pred": "4. Content & account terms"
+      },
+      {
+        "text": "write an email to my landlord about a broken heater",
+        "true": "5. Out of scope",
+        "pred": "3. User rights & controls"
+      }
+    ]
+  }
+}

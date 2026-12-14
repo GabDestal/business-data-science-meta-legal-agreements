@@ -25,4 +25,4 @@ Thumbs.db
 .idea/
 
 data/eval/domain_classifier.joblib
-data/eval/scope_classifier.joblib
+.gradio/
