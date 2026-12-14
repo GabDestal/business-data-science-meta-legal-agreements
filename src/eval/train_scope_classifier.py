@@ -1,4 +1,7 @@
-"""Train and evaluate the 5-category scope/fallback classifier on scope_data.jsonl.
+"""TF-IDF baseline for the 5-category scope classifier (the app uses the MiniLM model).
+
+The comparison table is produced by src.eval.eval_classifier_baselines, which reuses
+build_pipeline() from here; this script is kept to inspect the baseline on its own.
 
 Usage:
     python -m src.eval.train_scope_classifier
@@ -18,7 +21,7 @@ from sklearn.svm import LinearSVC
 from src.collect.sources import REPO_ROOT
 
 DATA_PATH = REPO_ROOT / "data" / "eval" / "scope_data.jsonl"
-MODEL_OUT = REPO_ROOT / "data" / "eval" / "scope_classifier.joblib"
+MODEL_OUT = REPO_ROOT / "models" / "tfidf_scope_classifier.joblib"
 
 
 def load_split(path: Path, split: str) -> tuple[list[str], list[str]]:

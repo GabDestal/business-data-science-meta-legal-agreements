@@ -1,400 +1,400 @@
-{"id": "3-045", "split": "train", "text": "How do I clear my off-Meta activity history? (variant 61)", "label": "3. User rights & controls"}
-{"id": "3-024", "split": "train", "text": "How do I stop cross-app data sharing where available? (variant 47)", "label": "3. User rights & controls"}
-{"id": "4-007", "split": "train", "text": "What are the rules against hate speech or harassment in Community Standards? (variant 51)", "label": "4. Content & account terms"}
-{"id": "4-015", "split": "train", "text": "How does Meta handle copyright infringement claims?", "label": "4. Content & account terms"}
-{"id": "4-079", "split": "test", "text": "What terms apply to Meta Verified subscriptions? (variant 63)", "label": "4. Content & account terms"}
-{"id": "2-017", "split": "train", "text": "How does Meta use my data to rank my feed and recommendations? (variant 7)", "label": "2. Data use & sharing"}
-{"id": "3-014", "split": "train", "text": "How do I clear my off-Meta activity history? (variant 45)", "label": "3. User rights & controls"}
-{"id": "4-021", "split": "train", "text": "Can I use Meta trademarks or brand assets in my app? (variant 21)", "label": "4. Content & account terms"}
-{"id": "4-071", "split": "test", "text": "How are disputes between users and Meta resolved? (variant 36)", "label": "4. Content & account terms"}
-{"id": "4-075", "split": "test", "text": "How does Meta handle copyright infringement claims? (variant 58)", "label": "4. Content & account terms"}
-{"id": "1-033", "split": "train", "text": "Does Meta collect biometric data from my photos or videos? (variant 55)", "label": "1. Data collection"}
-{"id": "2-063", "split": "val", "text": "How does Meta use information for safety, security, and integrity? (variant 10)", "label": "2. Data use & sharing"}
-{"id": "3-044", "split": "train", "text": "How can I download a copy of my Meta information? (variant 49)", "label": "3. User rights & controls"}
-{"id": "2-028", "split": "train", "text": "How does Meta use my public posts and comments? (variant 53)", "label": "2. Data use & sharing"}
-{"id": "5-024", "split": "train", "text": "What are the rules of chess castling? (variant 47)", "label": "5. Out of scope"}
-{"id": "1-067", "split": "val", "text": "How long does Meta keep my account data? (variant 36)", "label": "1. Data collection"}
-{"id": "1-046", "split": "train", "text": "How does Meta collect data from third-party websites and apps? (variant 50)", "label": "1. Data collection"}
-{"id": "5-019", "split": "train", "text": "What are the symptoms of seasonal allergies? (variant 41)", "label": "5. Out of scope"}
-{"id": "4-052", "split": "train", "text": "What license do I grant Meta when I upload content?", "label": "4. Content & account terms"}
-{"id": "2-055", "split": "train", "text": "Are WhatsApp messages used to train generative AI models? (variant 43)", "label": "2. Data use & sharing"}
-{"id": "3-004", "split": "train", "text": "How do I opt out of non-essential cookies? (variant 53)", "label": "3. User rights & controls"}
-{"id": "2-004", "split": "train", "text": "Is my data used to train Meta AI? (variant 32)", "label": "2. Data use & sharing"}
-{"id": "1-012", "split": "train", "text": "Does Instagram know my location? (variant 64)", "label": "1. Data collection"}
-{"id": "1-079", "split": "test", "text": "Does Instagram know my location? (variant 16)", "label": "1. Data collection"}
-{"id": "4-014", "split": "train", "text": "How does Meta handle copyright infringement claims? (variant 42)", "label": "4. Content & account terms"}
-{"id": "3-053", "split": "train", "text": "How can I appeal a content moderation or account decision? (variant 11)", "label": "3. User rights & controls"}
-{"id": "4-043", "split": "train", "text": "What license do I grant Meta when I upload content? (variant 17)", "label": "4. Content & account terms"}
-{"id": "3-006", "split": "train", "text": "How do I manage permissions for third-party apps connected to Meta? (variant 12)", "label": "3. User rights & controls"}
-{"id": "4-059", "split": "val", "text": "Does Meta limit its liability if the service goes down? (variant 14)", "label": "4. Content & account terms"}
-{"id": "5-072", "split": "test", "text": "Recommend a good sci-fi book to read.", "label": "5. Out of scope"}
-{"id": "3-080", "split": "test", "text": "How do I contact Meta's Data Protection Officer? (variant 55)", "label": "3. User rights & controls"}
-{"id": "1-029", "split": "train", "text": "How long does Meta keep my account data? (variant 52)", "label": "1. Data collection"}
-{"id": "4-064", "split": "val", "text": "What are the rules for running ads or commercial promotions? (variant 7)", "label": "4. Content & account terms"}
-{"id": "5-004", "split": "train", "text": "Explain how photosynthesis works in plants. (variant 38)", "label": "5. Out of scope"}
-{"id": "4-068", "split": "val", "text": "Does Meta own the photos I post?", "label": "4. Content & account terms"}
-{"id": "5-079", "split": "test", "text": "What is the best recipe for sourdough bread? (variant 17)", "label": "5. Out of scope"}
-{"id": "1-015", "split": "train", "text": "How long is deleted content retained in backups?", "label": "1. Data collection"}
-{"id": "4-020", "split": "train", "text": "Can Meta modify its Terms of Service or policies?", "label": "4. Content & account terms"}
-{"id": "1-016", "split": "train", "text": "How does Meta collect data from third-party websites and apps? (variant 18)", "label": "1. Data collection"}
-{"id": "1-060", "split": "val", "text": "What data is collected when I use Meta Horizon or VR headsets? (variant 41)", "label": "1. Data collection"}
-{"id": "1-055", "split": "train", "text": "Does Meta record my interactions with Meta AI chats? (variant 63)", "label": "1. Data collection"}
-{"id": "1-003", "split": "train", "text": "What data is collected when I use Meta Horizon or VR headsets? (variant 9)", "label": "1. Data collection"}
-{"id": "5-063", "split": "val", "text": "Recommend a good sci-fi book to read. (variant 39)", "label": "5. Out of scope"}
-{"id": "5-022", "split": "train", "text": "What is the capital city of Australia? (variant 60)", "label": "5. Out of scope"}
-{"id": "3-019", "split": "train", "text": "How can I access or correct personal data Meta holds about me? (variant 38)", "label": "3. User rights & controls"}
-{"id": "5-074", "split": "test", "text": "How do I calculate compound interest in Excel? (variant 24)", "label": "5. Out of scope"}
-{"id": "2-008", "split": "train", "text": "Does Meta share information with service providers and vendors? (variant 25)", "label": "2. Data use & sharing"}
-{"id": "4-047", "split": "train", "text": "What are the rules for running ads or commercial promotions? (variant 23)", "label": "4. Content & account terms"}
-{"id": "3-042", "split": "train", "text": "What rights do EU/EEA or California users have under privacy notices? (variant 30)", "label": "3. User rights & controls"}
-{"id": "5-023", "split": "train", "text": "How do I calculate compound interest in Excel? (variant 40)", "label": "5. Out of scope"}
-{"id": "2-002", "split": "train", "text": "Does Meta share information with service providers and vendors?", "label": "2. Data use & sharing"}
-{"id": "2-042", "split": "train", "text": "How does Meta use my public posts and comments?", "label": "2. Data use & sharing"}
-{"id": "1-026", "split": "train", "text": "How long does Meta keep my account data? (variant 4)", "label": "1. Data collection"}
-{"id": "4-078", "split": "test", "text": "What content is prohibited under Commerce Policies?", "label": "4. Content & account terms"}
-{"id": "2-058", "split": "val", "text": "Does Meta sell my personal information to data brokers? (variant 50)", "label": "2. Data use & sharing"}
-{"id": "1-022", "split": "train", "text": "What data is collected when I use Meta Horizon or VR headsets? (variant 57)", "label": "1. Data collection"}
-{"id": "4-069", "split": "test", "text": "What are the rules against hate speech or harassment in Community Standards? (variant 3)", "label": "4. Content & account terms"}
-{"id": "4-065", "split": "val", "text": "What are the rules for automated data collection on Meta? (variant 13)", "label": "4. Content & account terms"}
-{"id": "2-007", "split": "train", "text": "How does Meta share data across Facebook, Instagram, and WhatsApp? (variant 3)", "label": "2. Data use & sharing"}
-{"id": "2-035", "split": "train", "text": "Does Meta share analytics with third-party measurement partners? (variant 61)", "label": "2. Data use & sharing"}
-{"id": "3-022", "split": "train", "text": "How can I download a copy of my Meta information? (variant 17)", "label": "3. User rights & controls"}
-{"id": "5-048", "split": "train", "text": "What are the rules of chess castling? (variant 63)", "label": "5. Out of scope"}
-{"id": "1-056", "split": "train", "text": "Does Meta track my activity when I am logged out? (variant 58)", "label": "1. Data collection"}
-{"id": "5-001", "split": "train", "text": "Translate this paragraph into Spanish for me.", "label": "5. Out of scope"}
-{"id": "1-019", "split": "train", "text": "Does WhatsApp collect my contact list? (variant 37)", "label": "1. Data collection"}
-{"id": "4-039", "split": "train", "text": "What are the rules for automated data collection on Meta?", "label": "4. Content & account terms"}
-{"id": "3-037", "split": "train", "text": "How can I limit what information is visible to the public? (variant 9)", "label": "3. User rights & controls"}
-{"id": "1-068", "split": "val", "text": "What data is collected when I use Meta Horizon or VR headsets? (variant 25)", "label": "1. Data collection"}
-{"id": "2-064", "split": "val", "text": "How does Meta use information for safety, security, and integrity?", "label": "2. Data use & sharing"}
-{"id": "1-057", "split": "val", "text": "How long does Meta keep my account data?", "label": "1. Data collection"}
-{"id": "1-013", "split": "train", "text": "Does Meta collect biometric data from my photos or videos? (variant 7)", "label": "1. Data collection"}
-{"id": "2-014", "split": "train", "text": "How does Meta use my information to personalize ads? (variant 1)", "label": "2. Data use & sharing"}
-{"id": "5-037", "split": "train", "text": "What are the symptoms of seasonal allergies? (variant 25)", "label": "5. Out of scope"}
-{"id": "5-016", "split": "train", "text": "Help me write a cover letter for a marketing role. (variant 29)", "label": "5. Out of scope"}
-{"id": "1-005", "split": "train", "text": "What data is collected when I use Meta Horizon or VR headsets?", "label": "1. Data collection"}
-{"id": "1-064", "split": "val", "text": "How long is deleted content retained in backups? (variant 12)", "label": "1. Data collection"}
-{"id": "4-023", "split": "train", "text": "What are developer responsibilities under Meta Platform Terms? (variant 8)", "label": "4. Content & account terms"}
-{"id": "2-060", "split": "val", "text": "When does Meta share information with law enforcement or regulators? (variant 36)", "label": "2. Data use & sharing"}
-{"id": "2-011", "split": "train", "text": "Can business tools send customer events to Meta for ad targeting? (variant 8)", "label": "2. Data use & sharing"}
-{"id": "4-061", "split": "val", "text": "What are the rules for automated data collection on Meta? (variant 29)", "label": "4. Content & account terms"}
-{"id": "2-069", "split": "test", "text": "How does Meta use my data to rank my feed and recommendations? (variant 39)", "label": "2. Data use & sharing"}
-{"id": "3-059", "split": "val", "text": "How do I clear my off-Meta activity history?", "label": "3. User rights & controls"}
-{"id": "2-079", "split": "test", "text": "Is my data used to train Meta AI? (variant 64)", "label": "2. Data use & sharing"}
-{"id": "4-051", "split": "train", "text": "Can I use Meta trademarks or brand assets in my app? (variant 37)", "label": "4. Content & account terms"}
-{"id": "3-027", "split": "train", "text": "How can I appeal a content moderation or account decision?", "label": "3. User rights & controls"}
-{"id": "3-069", "split": "test", "text": "What privacy controls exist for teen and children's accounts? (variant 40)", "label": "3. User rights & controls"}
-{"id": "3-011", "split": "train", "text": "How do I opt out of non-essential cookies? (variant 21)", "label": "3. User rights & controls"}
-{"id": "3-040", "split": "train", "text": "How do I permanently delete my Facebook or Instagram account? (variant 2)", "label": "3. User rights & controls"}
-{"id": "3-031", "split": "train", "text": "How do I manage permissions for third-party apps connected to Meta? (variant 44)", "label": "3. User rights & controls"}
-{"id": "3-065", "split": "val", "text": "How do I stop cross-app data sharing where available? (variant 31)", "label": "3. User rights & controls"}
-{"id": "3-047", "split": "train", "text": "How do I object to my data being used for Meta AI training?", "label": "3. User rights & controls"}
-{"id": "2-054", "split": "train", "text": "How does Meta share data across Facebook, Instagram, and WhatsApp? (variant 19)", "label": "2. Data use & sharing"}
-{"id": "1-071", "split": "test", "text": "What information does Meta receive from business partners?", "label": "1. Data collection"}
-{"id": "1-043", "split": "train", "text": "Does Instagram know my location? (variant 48)", "label": "1. Data collection"}
-{"id": "4-038", "split": "train", "text": "What terms apply to Meta Verified subscriptions? (variant 15)", "label": "4. Content & account terms"}
-{"id": "3-043", "split": "train", "text": "How can I access or correct personal data Meta holds about me? (variant 6)", "label": "3. User rights & controls"}
-{"id": "4-016", "split": "train", "text": "Can I use Meta trademarks or brand assets in my app? (variant 53)", "label": "4. Content & account terms"}
-{"id": "4-031", "split": "train", "text": "What terms apply to Meta Verified subscriptions? (variant 47)", "label": "4. Content & account terms"}
-{"id": "1-020", "split": "train", "text": "Does Meta collect information about my network connection? (variant 29)", "label": "1. Data collection"}
-{"id": "4-076", "split": "test", "text": "What happens to my content if I delete my account? (variant 38)", "label": "4. Content & account terms"}
-{"id": "3-030", "split": "train", "text": "How do I stop cross-app data sharing where available? (variant 63)", "label": "3. User rights & controls"}
-{"id": "4-027", "split": "train", "text": "Does Meta limit its liability if the service goes down? (variant 62)", "label": "4. Content & account terms"}
-{"id": "1-076", "split": "test", "text": "What device information does Meta collect when I use Facebook? (variant 33)", "label": "1. Data collection"}
-{"id": "4-041", "split": "train", "text": "Does Meta own the photos I post? (variant 32)", "label": "4. Content & account terms"}
-{"id": "3-005", "split": "train", "text": "How do I permanently delete my Facebook or Instagram account? (variant 18)", "label": "3. User rights & controls"}
-{"id": "4-019", "split": "train", "text": "How are disputes between users and Meta resolved? (variant 4)", "label": "4. Content & account terms"}
-{"id": "3-057", "split": "val", "text": "How do I manage permissions for third-party apps connected to Meta?", "label": "3. User rights & controls"}
-{"id": "3-033", "split": "train", "text": "How can I limit what information is visible to the public?", "label": "3. User rights & controls"}
-{"id": "1-035", "split": "train", "text": "How does Meta log my IP address and browser type?", "label": "1. Data collection"}
-{"id": "3-028", "split": "train", "text": "How do I withdraw consent I previously gave to Meta? (variant 10)", "label": "3. User rights & controls"}
-{"id": "2-021", "split": "train", "text": "How does Meta use my information to personalize ads? (variant 33)", "label": "2. Data use & sharing"}
-{"id": "4-063", "split": "val", "text": "What are the rules for running ads or commercial promotions? (variant 55)", "label": "4. Content & account terms"}
-{"id": "1-054", "split": "train", "text": "Does Meta track my activity when I am logged out? (variant 10)", "label": "1. Data collection"}
-{"id": "2-030", "split": "train", "text": "Does Meta share my activity with advertisers in identifiable form?", "label": "2. Data use & sharing"}
-{"id": "4-026", "split": "train", "text": "What content is prohibited under Commerce Policies? (variant 60)", "label": "4. Content & account terms"}
-{"id": "5-032", "split": "train", "text": "Help me write a cover letter for a marketing role. (variant 45)", "label": "5. Out of scope"}
-{"id": "1-036", "split": "train", "text": "Does Meta collect biometric data from my photos or videos? (variant 39)", "label": "1. Data collection"}
-{"id": "5-064", "split": "val", "text": "Recommend a good sci-fi book to read. (variant 23)", "label": "5. Out of scope"}
-{"id": "3-072", "split": "test", "text": "How do I stop cross-app data sharing where available?", "label": "3. User rights & controls"}
-{"id": "1-018", "split": "train", "text": "How does Meta collect data from third-party websites and apps? (variant 2)", "label": "1. Data collection"}
-{"id": "3-075", "split": "test", "text": "How can I download a copy of my Meta information?", "label": "3. User rights & controls"}
-{"id": "2-016", "split": "train", "text": "How does Meta use my public posts and comments? (variant 5)", "label": "2. Data use & sharing"}
-{"id": "1-066", "split": "val", "text": "What information does Meta receive from business partners? (variant 59)", "label": "1. Data collection"}
-{"id": "4-022", "split": "train", "text": "What license do I grant Meta when I upload content? (variant 33)", "label": "4. Content & account terms"}
-{"id": "2-038", "split": "train", "text": "How does Meta use my profile data for account suggestions? (variant 46)", "label": "2. Data use & sharing"}
-{"id": "1-025", "split": "train", "text": "Does Meta collect biometric data from my photos or videos?", "label": "1. Data collection"}
-{"id": "1-050", "split": "train", "text": "What device information does Meta collect when I use Facebook? (variant 1)", "label": "1. Data collection"}
-{"id": "4-070", "split": "test", "text": "Does Meta own the photos I post? (variant 16)", "label": "4. Content & account terms"}
-{"id": "5-046", "split": "train", "text": "Help me write a cover letter for a marketing role. (variant 61)", "label": "5. Out of scope"}
-{"id": "1-063", "split": "val", "text": "What information does Meta receive from business partners? (variant 43)", "label": "1. Data collection"}
-{"id": "3-038", "split": "train", "text": "How can I limit what information is visible to the public? (variant 41)", "label": "3. User rights & controls"}
-{"id": "5-071", "split": "test", "text": "Give me a 20-minute bodyweight workout routine. (variant 58)", "label": "5. Out of scope"}
-{"id": "4-048", "split": "train", "text": "Can Meta modify its Terms of Service or policies? (variant 41)", "label": "4. Content & account terms"}
-{"id": "4-036", "split": "train", "text": "What license do I grant Meta when I upload content? (variant 1)", "label": "4. Content & account terms"}
-{"id": "2-051", "split": "train", "text": "How does Meta use my payment details when I buy something? (variant 12)", "label": "2. Data use & sharing"}
-{"id": "1-075", "split": "test", "text": "What do Meta cookies track across browsers? (variant 19)", "label": "1. Data collection"}
-{"id": "3-041", "split": "train", "text": "How can I download a copy of my Meta information? (variant 33)", "label": "3. User rights & controls"}
-{"id": "1-040", "split": "train", "text": "How does Meta log my IP address and browser type? (variant 8)", "label": "1. Data collection"}
-{"id": "4-018", "split": "train", "text": "How does Meta handle copyright infringement claims? (variant 10)", "label": "4. Content & account terms"}
-{"id": "5-056", "split": "train", "text": "Give me a 20-minute bodyweight workout routine. (variant 42)", "label": "5. Out of scope"}
-{"id": "3-016", "split": "train", "text": "What privacy controls exist for teen and children's accounts? (variant 8)", "label": "3. User rights & controls"}
-{"id": "1-058", "split": "val", "text": "What data does Threads collect from my Instagram profile? (variant 62)", "label": "1. Data collection"}
-{"id": "3-039", "split": "train", "text": "How do I object to my data being used for Meta AI training? (variant 35)", "label": "3. User rights & controls"}
-{"id": "4-013", "split": "train", "text": "What are the age requirements to create a Meta account?", "label": "4. Content & account terms"}
-{"id": "2-067", "split": "val", "text": "How does Meta use my payment details when I buy something? (variant 44)", "label": "2. Data use & sharing"}
-{"id": "1-004", "split": "train", "text": "What information does Meta receive from business partners? (variant 27)", "label": "1. Data collection"}
-{"id": "5-029", "split": "train", "text": "Recommend a good sci-fi book to read. (variant 55)", "label": "5. Out of scope"}
-{"id": "1-080", "split": "test", "text": "Does WhatsApp collect my contact list? (variant 53)", "label": "1. Data collection"}
-{"id": "1-041", "split": "train", "text": "What information does Meta gather when I click on an ad? (variant 38)", "label": "1. Data collection"}
-{"id": "5-036", "split": "train", "text": "Give me a 20-minute bodyweight workout routine.", "label": "5. Out of scope"}
-{"id": "5-017", "split": "train", "text": "Translate this paragraph into Spanish for me. (variant 52)", "label": "5. Out of scope"}
-{"id": "5-030", "split": "train", "text": "How do I tune a guitar to standard tuning? (variant 46)", "label": "5. Out of scope"}
-{"id": "5-058", "split": "val", "text": "What is the weather forecast in Paris this weekend? (variant 53)", "label": "5. Out of scope"}
-{"id": "3-077", "split": "test", "text": "What rights do EU/EEA or California users have under privacy notices?", "label": "3. User rights & controls"}
-{"id": "3-026", "split": "train", "text": "How do I clear my off-Meta activity history? (variant 13)", "label": "3. User rights & controls"}
-{"id": "4-073", "split": "test", "text": "Under what conditions can Meta suspend or disable my account? (variant 34)", "label": "4. Content & account terms"}
-{"id": "3-023", "split": "train", "text": "How can I access or correct personal data Meta holds about me? (variant 22)", "label": "3. User rights & controls"}
-{"id": "3-063", "split": "val", "text": "How do I withdraw consent I previously gave to Meta? (variant 42)", "label": "3. User rights & controls"}
-{"id": "5-006", "split": "train", "text": "What are the rules of chess castling? (variant 31)", "label": "5. Out of scope"}
-{"id": "3-008", "split": "train", "text": "How can I limit what information is visible to the public? (variant 57)", "label": "3. User rights & controls"}
-{"id": "4-072", "split": "test", "text": "Does Meta own the photos I post? (variant 48)", "label": "4. Content & account terms"}
-{"id": "3-001", "split": "train", "text": "How can I access or correct personal data Meta holds about me?", "label": "3. User rights & controls"}
-{"id": "5-028", "split": "train", "text": "How do I fix a leaking sink pipe? (variant 3)", "label": "5. Out of scope"}
-{"id": "2-080", "split": "test", "text": "How does Meta use information for safety, security, and integrity? (variant 58)", "label": "2. Data use & sharing"}
-{"id": "2-013", "split": "train", "text": "Does Meta sell my personal information to data brokers? (variant 34)", "label": "2. Data use & sharing"}
-{"id": "5-060", "split": "val", "text": "Translate this paragraph into Spanish for me. (variant 36)", "label": "5. Out of scope"}
-{"id": "1-049", "split": "train", "text": "What device information does Meta collect when I use Facebook? (variant 49)", "label": "1. Data collection"}
-{"id": "1-014", "split": "train", "text": "What do Meta cookies track across browsers? (variant 3)", "label": "1. Data collection"}
-{"id": "4-037", "split": "train", "text": "What content is prohibited under Commerce Policies? (variant 28)", "label": "4. Content & account terms"}
-{"id": "4-033", "split": "train", "text": "What happens to my content if I delete my account? (variant 54)", "label": "4. Content & account terms"}
-{"id": "3-079", "split": "test", "text": "How do I contact Meta's Data Protection Officer? (variant 39)", "label": "3. User rights & controls"}
-{"id": "3-009", "split": "train", "text": "What rights do EU/EEA or California users have under privacy notices? (variant 62)", "label": "3. User rights & controls"}
-{"id": "1-001", "split": "train", "text": "What data does Threads collect from my Instagram profile? (variant 46)", "label": "1. Data collection"}
-{"id": "2-052", "split": "train", "text": "How does Meta use my payment details when I buy something?", "label": "2. Data use & sharing"}
-{"id": "5-053", "split": "train", "text": "How do I fix a leaking sink pipe? (variant 19)", "label": "5. Out of scope"}
-{"id": "1-030", "split": "train", "text": "Does Meta record my interactions with Meta AI chats? (variant 47)", "label": "1. Data collection"}
-{"id": "3-056", "split": "train", "text": "What rights do EU/EEA or California users have under privacy notices? (variant 46)", "label": "3. User rights & controls"}
-{"id": "4-030", "split": "train", "text": "Can I use Meta trademarks or brand assets in my app?", "label": "4. Content & account terms"}
-{"id": "4-040", "split": "train", "text": "Does Meta own the photos I post? (variant 64)", "label": "4. Content & account terms"}
-{"id": "1-023", "split": "train", "text": "How does Meta log my IP address and browser type? (variant 24)", "label": "1. Data collection"}
-{"id": "5-021", "split": "train", "text": "What are the symptoms of seasonal allergies? (variant 9)", "label": "5. Out of scope"}
-{"id": "1-010", "split": "train", "text": "What do Meta cookies track across browsers? (variant 51)", "label": "1. Data collection"}
-{"id": "5-014", "split": "train", "text": "How do I tune a guitar to standard tuning? (variant 62)", "label": "5. Out of scope"}
-{"id": "2-023", "split": "train", "text": "How does Meta use my profile data for account suggestions?", "label": "2. Data use & sharing"}
-{"id": "5-047", "split": "train", "text": "Give me a 20-minute bodyweight workout routine. (variant 26)", "label": "5. Out of scope"}
-{"id": "4-010", "split": "train", "text": "Does Meta limit its liability if the service goes down?", "label": "4. Content & account terms"}
-{"id": "3-078", "split": "test", "text": "What privacy controls exist for teen and children's accounts? (variant 56)", "label": "3. User rights & controls"}
-{"id": "3-018", "split": "train", "text": "How do I withdraw consent I previously gave to Meta? (variant 58)", "label": "3. User rights & controls"}
-{"id": "2-026", "split": "train", "text": "How does Meta share data across Facebook, Instagram, and WhatsApp? (variant 35)", "label": "2. Data use & sharing"}
-{"id": "4-017", "split": "train", "text": "What terms apply to Meta Verified subscriptions?", "label": "4. Content & account terms"}
-{"id": "5-073", "split": "test", "text": "What is the best recipe for sourdough bread?", "label": "5. Out of scope"}
-{"id": "4-077", "split": "test", "text": "What are the age requirements to create a Meta account? (variant 43)", "label": "4. Content & account terms"}
-{"id": "3-012", "split": "train", "text": "How do I stop Meta using my data for ads? (variant 48)", "label": "3. User rights & controls"}
-{"id": "5-065", "split": "val", "text": "What are the symptoms of seasonal allergies? (variant 57)", "label": "5. Out of scope"}
-{"id": "2-006", "split": "train", "text": "How does Meta use information for safety, security, and integrity? (variant 26)", "label": "2. Data use & sharing"}
-{"id": "2-025", "split": "train", "text": "How does Meta share data across Facebook, Instagram, and WhatsApp? (variant 51)", "label": "2. Data use & sharing"}
-{"id": "2-010", "split": "train", "text": "Does Meta sell my personal information to data brokers? (variant 18)", "label": "2. Data use & sharing"}
-{"id": "5-075", "split": "test", "text": "What is the weather forecast in Paris this weekend? (variant 5)", "label": "5. Out of scope"}
-{"id": "4-080", "split": "test", "text": "What are the rules for automated data collection on Meta? (variant 45)", "label": "4. Content & account terms"}
-{"id": "2-046", "split": "train", "text": "How does Meta use my data to rank my feed and recommendations?", "label": "2. Data use & sharing"}
-{"id": "3-003", "split": "train", "text": "Where can I manage my ad preferences and off-Meta activity? (variant 52)", "label": "3. User rights & controls"}
-{"id": "2-032", "split": "train", "text": "Does Meta combine data from EU/EEA and non-EU regions? (variant 47)", "label": "2. Data use & sharing"}
-{"id": "5-059", "split": "val", "text": "Help me write a cover letter for a marketing role.", "label": "5. Out of scope"}
-{"id": "1-047", "split": "train", "text": "How long does Meta keep my account data? (variant 20)", "label": "1. Data collection"}
-{"id": "1-072", "split": "test", "text": "Does Meta track my activity when I am logged out? (variant 26)", "label": "1. Data collection"}
-{"id": "5-061", "split": "val", "text": "Write me a Python script to sort a list. (variant 48)", "label": "5. Out of scope"}
-{"id": "3-007", "split": "train", "text": "How can I limit what information is visible to the public? (variant 25)", "label": "3. User rights & controls"}
-{"id": "2-053", "split": "train", "text": "Does Meta share analytics with third-party measurement partners? (variant 13)", "label": "2. Data use & sharing"}
-{"id": "2-041", "split": "train", "text": "Does Meta share my activity with advertisers in identifiable form? (variant 38)", "label": "2. Data use & sharing"}
-{"id": "1-045", "split": "train", "text": "How does Meta collect data from third-party websites and apps? (variant 34)", "label": "1. Data collection"}
-{"id": "3-034", "split": "train", "text": "How do I manage permissions for third-party apps connected to Meta? (variant 60)", "label": "3. User rights & controls"}
-{"id": "5-080", "split": "test", "text": "What is the capital city of Australia? (variant 44)", "label": "5. Out of scope"}
-{"id": "3-074", "split": "test", "text": "Where can I manage my ad preferences and off-Meta activity? (variant 4)", "label": "3. User rights & controls"}
-{"id": "3-062", "split": "val", "text": "How do I contact Meta's Data Protection Officer? (variant 7)", "label": "3. User rights & controls"}
-{"id": "1-069", "split": "test", "text": "What data does Threads collect from my Instagram profile?", "label": "1. Data collection"}
-{"id": "3-051", "split": "train", "text": "How do I stop Meta using my data for ads? (variant 64)", "label": "3. User rights & controls"}
-{"id": "3-064", "split": "val", "text": "How do I object to my data being used for Meta AI training? (variant 51)", "label": "3. User rights & controls"}
-{"id": "3-036", "split": "train", "text": "How do I contact Meta's Data Protection Officer?", "label": "3. User rights & controls"}
-{"id": "1-006", "split": "train", "text": "What information does Meta receive from business partners? (variant 11)", "label": "1. Data collection"}
-{"id": "5-062", "split": "val", "text": "What is the capital city of Australia? (variant 28)", "label": "5. Out of scope"}
-{"id": "5-051", "split": "train", "text": "How do I configure nginx as a reverse proxy? (variant 27)", "label": "5. Out of scope"}
-{"id": "3-061", "split": "val", "text": "How do I stop Meta using my data for ads?", "label": "3. User rights & controls"}
-{"id": "3-055", "split": "train", "text": "How do I permanently delete my Facebook or Instagram account? (variant 34)", "label": "3. User rights & controls"}
-{"id": "3-013", "split": "train", "text": "Where can I manage my ad preferences and off-Meta activity? (variant 36)", "label": "3. User rights & controls"}
-{"id": "4-024", "split": "train", "text": "What terms apply to Meta Verified subscriptions? (variant 31)", "label": "4. Content & account terms"}
-{"id": "5-013", "split": "train", "text": "Explain how photosynthesis works in plants.", "label": "5. Out of scope"}
-{"id": "5-005", "split": "train", "text": "What is the best recipe for sourdough bread? (variant 1)", "label": "5. Out of scope"}
-{"id": "5-009", "split": "train", "text": "What is the weather forecast in Paris this weekend? (variant 37)", "label": "5. Out of scope"}
-{"id": "5-018", "split": "train", "text": "What is the capital city of Australia?", "label": "5. Out of scope"}
-{"id": "2-003", "split": "train", "text": "Is my data used to train Meta AI? (variant 48)", "label": "2. Data use & sharing"}
-{"id": "5-054", "split": "train", "text": "Recommend a good sci-fi book to read. (variant 7)", "label": "5. Out of scope"}
-{"id": "5-031", "split": "train", "text": "What is the best recipe for sourdough bread? (variant 49)", "label": "5. Out of scope"}
-{"id": "3-068", "split": "val", "text": "How can I download a copy of my Meta information? (variant 1)", "label": "3. User rights & controls"}
-{"id": "1-011", "split": "train", "text": "Does Meta record my interactions with Meta AI chats? (variant 15)", "label": "1. Data collection"}
-{"id": "2-074", "split": "test", "text": "Does Meta share information with service providers and vendors? (variant 9)", "label": "2. Data use & sharing"}
-{"id": "1-021", "split": "train", "text": "Does Meta collect biometric data from my photos or videos? (variant 23)", "label": "1. Data collection"}
-{"id": "4-009", "split": "train", "text": "What are the age requirements to create a Meta account? (variant 59)", "label": "4. Content & account terms"}
-{"id": "2-047", "split": "train", "text": "Does Meta share information with service providers and vendors? (variant 41)", "label": "2. Data use & sharing"}
-{"id": "5-043", "split": "train", "text": "Who won the Champions League final last year? (variant 50)", "label": "5. Out of scope"}
-{"id": "5-041", "split": "train", "text": "Write me a Python script to sort a list. (variant 64)", "label": "5. Out of scope"}
-{"id": "1-070", "split": "test", "text": "What data does Threads collect from my Instagram profile? (variant 14)", "label": "1. Data collection"}
-{"id": "4-002", "split": "train", "text": "What are the age requirements to create a Meta account? (variant 11)", "label": "4. Content & account terms"}
-{"id": "2-024", "split": "train", "text": "Does Meta combine data from EU/EEA and non-EU regions?", "label": "2. Data use & sharing"}
-{"id": "3-020", "split": "train", "text": "How do I withdraw consent I previously gave to Meta?", "label": "3. User rights & controls"}
-{"id": "4-067", "split": "val", "text": "What are the rules for running ads or commercial promotions?", "label": "4. Content & account terms"}
-{"id": "5-050", "split": "train", "text": "How do I calculate compound interest in Excel? (variant 8)", "label": "5. Out of scope"}
-{"id": "4-057", "split": "val", "text": "How are disputes between users and Meta resolved? (variant 20)", "label": "4. Content & account terms"}
-{"id": "1-032", "split": "train", "text": "What do Meta cookies track across browsers? (variant 35)", "label": "1. Data collection"}
-{"id": "2-033", "split": "train", "text": "When does Meta share information with law enforcement or regulators?", "label": "2. Data use & sharing"}
-{"id": "1-074", "split": "test", "text": "How does Meta log my IP address and browser type? (variant 56)", "label": "1. Data collection"}
-{"id": "3-076", "split": "test", "text": "How do I opt out of non-essential cookies?", "label": "3. User rights & controls"}
-{"id": "5-003", "split": "train", "text": "Explain how photosynthesis works in plants. (variant 22)", "label": "5. Out of scope"}
-{"id": "3-052", "split": "train", "text": "How do I permanently delete my Facebook or Instagram account? (variant 50)", "label": "3. User rights & controls"}
-{"id": "3-032", "split": "train", "text": "What rights do EU/EEA or California users have under privacy notices? (variant 14)", "label": "3. User rights & controls"}
-{"id": "4-053", "split": "train", "text": "What are the rules for automated data collection on Meta? (variant 61)", "label": "4. Content & account terms"}
-{"id": "2-078", "split": "test", "text": "Does Meta share analytics with third-party measurement partners? (variant 45)", "label": "2. Data use & sharing"}
-{"id": "2-005", "split": "train", "text": "When does Meta share information with law enforcement or regulators? (variant 4)", "label": "2. Data use & sharing"}
-{"id": "4-050", "split": "train", "text": "What are the age requirements to create a Meta account? (variant 27)", "label": "4. Content & account terms"}
-{"id": "5-027", "split": "train", "text": "How do I fix a leaking sink pipe?", "label": "5. Out of scope"}
-{"id": "1-073", "split": "test", "text": "Does Meta collect information about my network connection? (variant 13)", "label": "1. Data collection"}
-{"id": "2-057", "split": "val", "text": "How does Meta share data across Facebook, Instagram, and WhatsApp?", "label": "2. Data use & sharing"}
-{"id": "5-026", "split": "train", "text": "What are the rules of chess castling?", "label": "5. Out of scope"}
-{"id": "5-055", "split": "train", "text": "How do I calculate compound interest in Excel?", "label": "5. Out of scope"}
-{"id": "4-074", "split": "test", "text": "Can Meta modify its Terms of Service or policies? (variant 9)", "label": "4. Content & account terms"}
-{"id": "5-076", "split": "test", "text": "Write me a Python script to sort a list.", "label": "5. Out of scope"}
-{"id": "2-022", "split": "train", "text": "How does Meta use my information to personalize ads? (variant 17)", "label": "2. Data use & sharing"}
-{"id": "4-060", "split": "val", "text": "Under what conditions can Meta suspend or disable my account? (variant 18)", "label": "4. Content & account terms"}
-{"id": "2-040", "split": "train", "text": "Does Meta share analytics with third-party measurement partners?", "label": "2. Data use & sharing"}
-{"id": "1-037", "split": "train", "text": "What device information does Meta collect when I use Facebook? (variant 17)", "label": "1. Data collection"}
-{"id": "5-044", "split": "train", "text": "How do I configure nginx as a reverse proxy? (variant 11)", "label": "5. Out of scope"}
-{"id": "5-025", "split": "train", "text": "How do I configure nginx as a reverse proxy? (variant 43)", "label": "5. Out of scope"}
-{"id": "2-068", "split": "val", "text": "Are WhatsApp messages used to train generative AI models? (variant 59)", "label": "2. Data use & sharing"}
-{"id": "5-067", "split": "val", "text": "How do I tune a guitar to standard tuning?", "label": "5. Out of scope"}
-{"id": "1-017", "split": "train", "text": "What device information does Meta collect when I use Facebook?", "label": "1. Data collection"}
-{"id": "5-010", "split": "train", "text": "How do I calculate compound interest in Excel? (variant 56)", "label": "5. Out of scope"}
-{"id": "5-002", "split": "train", "text": "What is the weather forecast in Paris this weekend?", "label": "5. Out of scope"}
-{"id": "4-055", "split": "train", "text": "Under what conditions can Meta suspend or disable my account? (variant 50)", "label": "4. Content & account terms"}
-{"id": "3-050", "split": "train", "text": "How can I appeal a content moderation or account decision? (variant 59)", "label": "3. User rights & controls"}
-{"id": "1-002", "split": "train", "text": "Does Meta record my interactions with Meta AI chats? (variant 31)", "label": "1. Data collection"}
-{"id": "5-068", "split": "val", "text": "Give me a 20-minute bodyweight workout routine. (variant 10)", "label": "5. Out of scope"}
-{"id": "1-039", "split": "train", "text": "Does Meta collect information about my network connection?", "label": "1. Data collection"}
-{"id": "2-009", "split": "train", "text": "How does Meta use my public posts and comments? (variant 21)", "label": "2. Data use & sharing"}
-{"id": "2-043", "split": "train", "text": "How does Meta use information for safety, security, and integrity? (variant 42)", "label": "2. Data use & sharing"}
-{"id": "2-001", "split": "train", "text": "How does Meta use my payment details when I buy something? (variant 60)", "label": "2. Data use & sharing"}
-{"id": "1-042", "split": "train", "text": "How long is deleted content retained in backups? (variant 28)", "label": "1. Data collection"}
-{"id": "2-056", "split": "train", "text": "How does Meta use my information to personalize ads? (variant 49)", "label": "2. Data use & sharing"}
-{"id": "2-029", "split": "train", "text": "How does Meta use my data to rank my feed and recommendations? (variant 23)", "label": "2. Data use & sharing"}
-{"id": "2-027", "split": "train", "text": "Can business tools send customer events to Meta for ad targeting? (variant 24)", "label": "2. Data use & sharing"}
-{"id": "1-051", "split": "train", "text": "Does Meta track my activity when I am logged out?", "label": "1. Data collection"}
-{"id": "1-031", "split": "train", "text": "Does Meta track my activity when I am logged out? (variant 42)", "label": "1. Data collection"}
-{"id": "5-042", "split": "train", "text": "Who won the Champions League final last year?", "label": "5. Out of scope"}
-{"id": "3-060", "split": "val", "text": "How do I manage permissions for third-party apps connected to Meta? (variant 28)", "label": "3. User rights & controls"}
-{"id": "2-073", "split": "test", "text": "Does Meta sell my personal information to data brokers?", "label": "2. Data use & sharing"}
-{"id": "3-067", "split": "val", "text": "How do I permanently delete my Facebook or Instagram account?", "label": "3. User rights & controls"}
-{"id": "3-071", "split": "test", "text": "How do I stop Meta using my data for ads? (variant 32)", "label": "3. User rights & controls"}
-{"id": "3-035", "split": "train", "text": "How do I stop cross-app data sharing where available? (variant 15)", "label": "3. User rights & controls"}
-{"id": "4-028", "split": "train", "text": "What are developer responsibilities under Meta Platform Terms? (variant 56)", "label": "4. Content & account terms"}
-{"id": "2-036", "split": "train", "text": "Are WhatsApp messages used to train generative AI models? (variant 11)", "label": "2. Data use & sharing"}
-{"id": "3-054", "split": "train", "text": "Where can I manage my ad preferences and off-Meta activity? (variant 20)", "label": "3. User rights & controls"}
-{"id": "4-046", "split": "train", "text": "Can I use Meta trademarks or brand assets in my app? (variant 5)", "label": "4. Content & account terms"}
-{"id": "1-061", "split": "val", "text": "Does WhatsApp collect my contact list? (variant 21)", "label": "1. Data collection"}
-{"id": "2-048", "split": "train", "text": "How does Meta use my profile data for account suggestions? (variant 14)", "label": "2. Data use & sharing"}
-{"id": "5-078", "split": "test", "text": "Write me a Python script to sort a list. (variant 32)", "label": "5. Out of scope"}
-{"id": "2-076", "split": "test", "text": "How does Meta use my profile data for account suggestions? (variant 62)", "label": "2. Data use & sharing"}
-{"id": "4-049", "split": "train", "text": "What content is prohibited under Commerce Policies? (variant 44)", "label": "4. Content & account terms"}
-{"id": "1-077", "split": "test", "text": "How long is deleted content retained in backups? (variant 44)", "label": "1. Data collection"}
-{"id": "1-078", "split": "test", "text": "Does WhatsApp collect my contact list? (variant 5)", "label": "1. Data collection"}
-{"id": "5-012", "split": "train", "text": "Help me write a cover letter for a marketing role. (variant 13)", "label": "5. Out of scope"}
-{"id": "4-056", "split": "train", "text": "What are developer responsibilities under Meta Platform Terms?", "label": "4. Content & account terms"}
-{"id": "1-038", "split": "train", "text": "How long is deleted content retained in backups? (variant 60)", "label": "1. Data collection"}
-{"id": "5-008", "split": "train", "text": "Explain how photosynthesis works in plants. (variant 54)", "label": "5. Out of scope"}
-{"id": "3-046", "split": "train", "text": "How do I opt out of non-essential cookies? (variant 37)", "label": "3. User rights & controls"}
+{"id": "5-069", "split": "test", "text": "How do I change my Facebook profile picture?", "label": "5. Out of scope"}
+{"id": "4-029", "split": "train", "text": "Can I use Meta AI outputs for commercial purposes?", "label": "4. Content & account terms"}
+{"id": "2-014", "split": "train", "text": "Does Meta give my data to the government?", "label": "2. Data use & sharing"}
+{"id": "4-051", "split": "train", "text": "What are the rules on misinformation?", "label": "4. Content & account terms"}
+{"id": "3-060", "split": "val", "text": "How do I appeal if my account was disabled?", "label": "3. User rights & controls"}
+{"id": "5-051", "split": "train", "text": "How do I make a budget spreadsheet?", "label": "5. Out of scope"}
+{"id": "4-032", "split": "train", "text": "Can I use Facebook to run a contest or giveaway?", "label": "4. Content & account terms"}
+{"id": "1-072", "split": "test", "text": "What information does Meta receive from business partners?", "label": "1. Data collection"}
+{"id": "4-049", "split": "train", "text": "who owns my instagram reels", "label": "4. Content & account terms"}
+{"id": "2-055", "split": "train", "text": "Can Meta reuse my data for purposes I didn't agree to?", "label": "2. Data use & sharing"}
+{"id": "3-039", "split": "train", "text": "How do I delete photos Meta has of me?", "label": "3. User rights & controls"}
+{"id": "5-075", "split": "test", "text": "What is the meaning of life?", "label": "5. Out of scope"}
+{"id": "4-017", "split": "train", "text": "Can I sue Meta?", "label": "4. Content & account terms"}
+{"id": "5-052", "split": "train", "text": "Write me a Python script to sort a list.", "label": "5. Out of scope"}
+{"id": "3-026", "split": "train", "text": "How do I contact Meta's Data Protection Officer?", "label": "3. User rights & controls"}
+{"id": "4-038", "split": "train", "text": "What are the terms of the no-ads subscription?", "label": "4. Content & account terms"}
+{"id": "1-052", "split": "train", "text": "Does Meta store my credit card number?", "label": "1. Data collection"}
+{"id": "5-004", "split": "train", "text": "Give me ideas for a birthday party.", "label": "5. Out of scope"}
+{"id": "2-080", "split": "test", "text": "Does Meta use AI to analyze my photos?", "label": "2. Data use & sharing"}
+{"id": "4-074", "split": "test", "text": "What law governs the Facebook Terms?", "label": "4. Content & account terms"}
+{"id": "2-031", "split": "train", "text": "Is my information used to train Meta's recommendation algorithms?", "label": "2. Data use & sharing"}
+{"id": "5-039", "split": "train", "text": "Which Meta headset has the best battery life?", "label": "5. Out of scope"}
+{"id": "3-014", "split": "train", "text": "Who do I contact in Ireland about my Meta data?", "label": "3. User rights & controls"}
+{"id": "5-008", "split": "train", "text": "How do I configure nginx as a reverse proxy?", "label": "5. Out of scope"}
+{"id": "5-070", "split": "test", "text": "Give me a 20-minute bodyweight workout routine.", "label": "5. Out of scope"}
+{"id": "1-037", "split": "train", "text": "What information about my contacts does Messenger upload if I sync my address book?", "label": "1. Data collection"}
+{"id": "1-025", "split": "train", "text": "What does the Meta pixel collect when I visit a shopping site?", "label": "1. Data collection"}
+{"id": "3-054", "split": "train", "text": "How do I delete my search history on Facebook?", "label": "3. User rights & controls"}
+{"id": "1-079", "split": "test", "text": "What do Meta cookies track across browsers?", "label": "1. Data collection"}
+{"id": "5-014", "split": "train", "text": "Recommend a good sci-fi book to read.", "label": "5. Out of scope"}
+{"id": "4-033", "split": "train", "text": "Is scraping Facebook allowed?", "label": "4. Content & account terms"}
+{"id": "3-037", "split": "train", "text": "How do I appeal to the Oversight Board?", "label": "3. User rights & controls"}
+{"id": "1-065", "split": "val", "text": "Does Meta know my exact home address?", "label": "1. Data collection"}
+{"id": "4-046", "split": "train", "text": "How are disputes between users and Meta resolved?", "label": "4. Content & account terms"}
+{"id": "5-053", "split": "train", "text": "Translate this paragraph into Spanish for me.", "label": "5. Out of scope"}
+{"id": "4-025", "split": "train", "text": "Is there an arbitration clause in the terms?", "label": "4. Content & account terms"}
+{"id": "2-049", "split": "train", "text": "Can Meta use my data to detect illegal activity?", "label": "2. Data use & sharing"}
+{"id": "4-042", "split": "train", "text": "What are the rules against hate speech?", "label": "4. Content & account terms"}
+{"id": "3-042", "split": "train", "text": "How do I withdraw consent I previously gave to Meta?", "label": "3. User rights & controls"}
+{"id": "2-008", "split": "train", "text": "Are WhatsApp messages used to train generative AI models?", "label": "2. Data use & sharing"}
+{"id": "1-018", "split": "train", "text": "Does Meta log the people I call on WhatsApp?", "label": "1. Data collection"}
+{"id": "4-006", "split": "train", "text": "Is it allowed to buy followers?", "label": "4. Content & account terms"}
+{"id": "1-012", "split": "train", "text": "What does Meta collect when I use Meta AI in WhatsApp?", "label": "1. Data collection"}
+{"id": "4-010", "split": "train", "text": "What is Meta's policy on dangerous organizations?", "label": "4. Content & account terms"}
+{"id": "1-069", "split": "test", "text": "Does Meta collect information about my physical movements in VR?", "label": "1. Data collection"}
+{"id": "3-070", "split": "test", "text": "How do I access data Meta holds about me if I don't have an account?", "label": "3. User rights & controls"}
+{"id": "1-030", "split": "train", "text": "Does Meta collect info when I watch videos without liking them?", "label": "1. Data collection"}
+{"id": "3-043", "split": "train", "text": "How can parents supervise their teen's Instagram?", "label": "3. User rights & controls"}
+{"id": "5-062", "split": "val", "text": "What is Meta's stock price today?", "label": "5. Out of scope"}
+{"id": "2-009", "split": "train", "text": "How does Meta use my information to personalize ads?", "label": "2. Data use & sharing"}
+{"id": "2-026", "split": "train", "text": "Can advertisers see my name and email?", "label": "2. Data use & sharing"}
+{"id": "1-068", "split": "val", "text": "Does Meta collect the photos' EXIF data like location and camera model?", "label": "1. Data collection"}
+{"id": "1-027", "split": "train", "text": "How much of my browsing on Instagram's in-app browser is recorded?", "label": "1. Data collection"}
+{"id": "5-067", "split": "val", "text": "What are the best restaurants in Lyon?", "label": "5. Out of scope"}
+{"id": "2-001", "split": "train", "text": "What does Meta do with the data from the Meta pixel?", "label": "2. Data use & sharing"}
+{"id": "3-041", "split": "train", "text": "can i make meta delete everything about me", "label": "3. User rights & controls"}
+{"id": "2-003", "split": "train", "text": "How is my location used to show local ads?", "label": "2. Data use & sharing"}
+{"id": "5-076", "split": "test", "text": "tell me a joke", "label": "5. Out of scope"}
+{"id": "4-019", "split": "train", "text": "Are deepfakes allowed on Facebook?", "label": "4. Content & account terms"}
+{"id": "2-071", "split": "test", "text": "How does Meta use my data to rank my feed and recommendations?", "label": "2. Data use & sharing"}
+{"id": "4-062", "split": "val", "text": "Is spam a violation of the terms?", "label": "4. Content & account terms"}
+{"id": "4-072", "split": "test", "text": "Does Meta allow content about drugs?", "label": "4. Content & account terms"}
+{"id": "5-050", "split": "train", "text": "Summarize the plot of Hamlet.", "label": "5. Out of scope"}
+{"id": "3-016", "split": "train", "text": "How do I control who can tag me in photos?", "label": "3. User rights & controls"}
+{"id": "3-006", "split": "train", "text": "what can i do if i dont agree with the privacy policy", "label": "3. User rights & controls"}
+{"id": "3-018", "split": "train", "text": "How do I change my audience for future posts?", "label": "3. User rights & controls"}
+{"id": "1-075", "split": "test", "text": "does instagram save the photos i never posted", "label": "1. Data collection"}
+{"id": "3-053", "split": "train", "text": "How do I opt out of non-essential cookies?", "label": "3. User rights & controls"}
+{"id": "1-010", "split": "train", "text": "Does Meta collect my health or fitness data from connected apps?", "label": "1. Data collection"}
+{"id": "2-015", "split": "train", "text": "How does Meta use my information for safety and security?", "label": "2. Data use & sharing"}
+{"id": "1-051", "split": "train", "text": "Does Instagram know my location?", "label": "1. Data collection"}
+{"id": "2-038", "split": "train", "text": "What does Meta do with data from businesses I message on WhatsApp?", "label": "2. Data use & sharing"}
+{"id": "5-015", "split": "train", "text": "How do I reset my router?", "label": "5. Out of scope"}
+{"id": "5-021", "split": "train", "text": "What are the rules of basketball?", "label": "5. Out of scope"}
+{"id": "1-014", "split": "train", "text": "Is my face scanned when I upload a profile photo?", "label": "1. Data collection"}
+{"id": "3-015", "split": "train", "text": "How can I appeal a content moderation decision?", "label": "3. User rights & controls"}
+{"id": "5-017", "split": "train", "text": "What is the population of Brazil?", "label": "5. Out of scope"}
+{"id": "2-062", "split": "val", "text": "Are my private messages shared with third parties?", "label": "2. Data use & sharing"}
+{"id": "2-013", "split": "train", "text": "Is my information shared with researchers or academics?", "label": "2. Data use & sharing"}
+{"id": "1-078", "split": "test", "text": "Does Meta collect information about purchases I make on other websites?", "label": "1. Data collection"}
+{"id": "3-075", "split": "test", "text": "How do I stop my Quest from collecting eye tracking data?", "label": "3. User rights & controls"}
+{"id": "4-026", "split": "train", "text": "does meta pay me if my post goes viral", "label": "4. Content & account terms"}
+{"id": "4-054", "split": "train", "text": "Does Meta take responsibility for what other users post?", "label": "4. Content & account terms"}
+{"id": "5-033", "split": "train", "text": "What is inflation?", "label": "5. Out of scope"}
+{"id": "2-044", "split": "train", "text": "Does WhatsApp share my phone number with Facebook?", "label": "2. Data use & sharing"}
+{"id": "1-073", "split": "test", "text": "Does Meta collect my email contacts if I connect my Gmail?", "label": "1. Data collection"}
+{"id": "5-011", "split": "train", "text": "What is the best recipe for sourdough bread?", "label": "5. Out of scope"}
+{"id": "4-065", "split": "val", "text": "Can I post someone's photo without their consent?", "label": "4. Content & account terms"}
+{"id": "2-052", "split": "train", "text": "Are my comments on public pages used to train language models?", "label": "2. Data use & sharing"}
+{"id": "3-013", "split": "train", "text": "How do I control which cookies Meta uses on other websites?", "label": "3. User rights & controls"}
+{"id": "1-031", "split": "train", "text": "Does Meta collect information from the devices on my Wi-Fi network?", "label": "1. Data collection"}
+{"id": "3-028", "split": "train", "text": "Can I opt out of the Accounts Center?", "label": "3. User rights & controls"}
+{"id": "5-049", "split": "train", "text": "Is Threads better than X?", "label": "5. Out of scope"}
+{"id": "3-072", "split": "test", "text": "How do I stop WhatsApp from sharing my data?", "label": "3. User rights & controls"}
+{"id": "1-026", "split": "train", "text": "Does Facebook keep my search history?", "label": "1. Data collection"}
+{"id": "3-077", "split": "test", "text": "How do I clear my off-Meta activity history?", "label": "3. User rights & controls"}
+{"id": "1-004", "split": "train", "text": "For how long are my IP logs kept?", "label": "1. Data collection"}
+{"id": "3-073", "split": "test", "text": "How do I stop Meta from using my location?", "label": "3. User rights & controls"}
+{"id": "3-032", "split": "train", "text": "How do I adjust settings for sensitive content?", "label": "3. User rights & controls"}
+{"id": "4-005", "split": "train", "text": "Can I use a fake name on Facebook?", "label": "4. Content & account terms"}
+{"id": "4-070", "split": "test", "text": "Can minors use Meta AI?", "label": "4. Content & account terms"}
+{"id": "1-009", "split": "train", "text": "What information does Meta get from advertisers about me?", "label": "1. Data collection"}
+{"id": "5-047", "split": "train", "text": "How do I pin a message in a WhatsApp group?", "label": "5. Out of scope"}
+{"id": "1-029", "split": "train", "text": "Are my mouse movements tracked on Facebook?", "label": "1. Data collection"}
+{"id": "1-045", "split": "train", "text": "Is my contact book uploaded when I install Messenger?", "label": "1. Data collection"}
+{"id": "5-041", "split": "train", "text": "How do I create a Facebook event?", "label": "5. Out of scope"}
+{"id": "4-052", "split": "train", "text": "What are developer responsibilities under the Platform Terms?", "label": "4. Content & account terms"}
+{"id": "2-016", "split": "train", "text": "What legal basis does Meta rely on to use my data for ads in the EU?", "label": "2. Data use & sharing"}
+{"id": "1-003", "split": "train", "text": "Does Meta know which other apps are installed on my phone?", "label": "1. Data collection"}
+{"id": "4-045", "split": "train", "text": "Can businesses scrape public Instagram profiles?", "label": "4. Content & account terms"}
+{"id": "1-011", "split": "train", "text": "Does Meta record my conversations with Meta AI?", "label": "1. Data collection"}
+{"id": "3-044", "split": "train", "text": "How do I request data portability to another service?", "label": "3. User rights & controls"}
+{"id": "4-053", "split": "train", "text": "Can Meta remove my content without telling me?", "label": "4. Content & account terms"}
+{"id": "1-054", "split": "train", "text": "Does Meta keep my voice recordings when I use voice commands?", "label": "1. Data collection"}
+{"id": "3-007", "split": "train", "text": "How do I remove my phone number from my account?", "label": "3. User rights & controls"}
+{"id": "2-017", "split": "train", "text": "Is my data used to train Meta AI?", "label": "2. Data use & sharing"}
+{"id": "3-068", "split": "val", "text": "How do I stop Meta using my data for ads?", "label": "3. User rights & controls"}
+{"id": "4-018", "split": "train", "text": "What are the rules for posting about regulated goods like alcohol?", "label": "4. Content & account terms"}
+{"id": "3-029", "split": "train", "text": "How do I disable contact uploading?", "label": "3. User rights & controls"}
+{"id": "4-028", "split": "train", "text": "What are the rules about child safety on Meta?", "label": "4. Content & account terms"}
+{"id": "4-030", "split": "train", "text": "What license do I grant Meta when I upload content?", "label": "4. Content & account terms"}
+{"id": "2-065", "split": "val", "text": "Can businesses upload customer lists to Meta for ad targeting?", "label": "2. Data use & sharing"}
+{"id": "1-059", "split": "val", "text": "Does Meta collect the time zone and language settings of my device?", "label": "1. Data collection"}
+{"id": "3-074", "split": "test", "text": "How do I change who can see my friends list?", "label": "3. User rights & controls"}
+{"id": "1-042", "split": "train", "text": "How does Meta track me across devices?", "label": "1. Data collection"}
+{"id": "1-049", "split": "train", "text": "Does Meta track my activity when I am logged out?", "label": "1. Data collection"}
 {"id": "1-034", "split": "train", "text": "How does Meta collect data from third-party websites and apps?", "label": "1. Data collection"}
-{"id": "1-059", "split": "val", "text": "What data does Threads collect from my Instagram profile? (variant 30)", "label": "1. Data collection"}
-{"id": "4-005", "split": "train", "text": "Can Meta modify its Terms of Service or policies? (variant 25)", "label": "4. Content & account terms"}
-{"id": "2-050", "split": "train", "text": "Can business tools send customer events to Meta for ad targeting?", "label": "2. Data use & sharing"}
-{"id": "1-027", "split": "train", "text": "Does Meta collect information about my network connection? (variant 61)", "label": "1. Data collection"}
-{"id": "5-033", "split": "train", "text": "What are the rules of chess castling? (variant 15)", "label": "5. Out of scope"}
-{"id": "3-015", "split": "train", "text": "How do I opt out of non-essential cookies? (variant 5)", "label": "3. User rights & controls"}
-{"id": "3-066", "split": "val", "text": "What privacy controls exist for teen and children's accounts? (variant 24)", "label": "3. User rights & controls"}
-{"id": "4-006", "split": "train", "text": "How are disputes between users and Meta resolved? (variant 52)", "label": "4. Content & account terms"}
-{"id": "4-001", "split": "train", "text": "Does Meta limit its liability if the service goes down? (variant 30)", "label": "4. Content & account terms"}
-{"id": "2-066", "split": "val", "text": "How does Meta use my information to personalize ads?", "label": "2. Data use & sharing"}
-{"id": "4-054", "split": "train", "text": "What are the rules against hate speech or harassment in Community Standards?", "label": "4. Content & account terms"}
-{"id": "1-007", "split": "train", "text": "Does Instagram know my location? (variant 32)", "label": "1. Data collection"}
-{"id": "1-053", "split": "train", "text": "How does Meta log my IP address and browser type? (variant 40)", "label": "1. Data collection"}
-{"id": "5-066", "split": "val", "text": "Write me a Python script to sort a list. (variant 16)", "label": "5. Out of scope"}
-{"id": "5-007", "split": "train", "text": "Translate this paragraph into Spanish for me. (variant 20)", "label": "5. Out of scope"}
-{"id": "5-015", "split": "train", "text": "How do I configure nginx as a reverse proxy? (variant 59)", "label": "5. Out of scope"}
-{"id": "2-070", "split": "test", "text": "How does Meta use my profile data for account suggestions? (variant 30)", "label": "2. Data use & sharing"}
-{"id": "5-052", "split": "train", "text": "What is the capital city of Australia? (variant 12)", "label": "5. Out of scope"}
-{"id": "1-028", "split": "train", "text": "What information does Meta gather when I click on an ad? (variant 6)", "label": "1. Data collection"}
-{"id": "1-024", "split": "train", "text": "What do Meta cookies track across browsers?", "label": "1. Data collection"}
-{"id": "2-061", "split": "val", "text": "Does Meta share my activity with advertisers in identifiable form? (variant 6)", "label": "2. Data use & sharing"}
-{"id": "1-065", "split": "val", "text": "What information does Meta gather when I click on an ad?", "label": "1. Data collection"}
-{"id": "4-034", "split": "train", "text": "Under what conditions can Meta suspend or disable my account? (variant 2)", "label": "4. Content & account terms"}
-{"id": "1-008", "split": "train", "text": "Does WhatsApp collect my contact list?", "label": "1. Data collection"}
-{"id": "2-075", "split": "test", "text": "How does Meta use my public posts and comments? (variant 37)", "label": "2. Data use & sharing"}
-{"id": "2-012", "split": "train", "text": "Does Meta combine data from EU/EEA and non-EU regions? (variant 63)", "label": "2. Data use & sharing"}
-{"id": "3-025", "split": "train", "text": "What privacy controls exist for teen and children's accounts?", "label": "3. User rights & controls"}
-{"id": "2-037", "split": "train", "text": "Are WhatsApp messages used to train generative AI models?", "label": "2. Data use & sharing"}
-{"id": "2-072", "split": "test", "text": "Does Meta share information with service providers and vendors? (variant 57)", "label": "2. Data use & sharing"}
-{"id": "2-020", "split": "train", "text": "Does Meta share my activity with advertisers in identifiable form? (variant 22)", "label": "2. Data use & sharing"}
-{"id": "1-052", "split": "train", "text": "What information does Meta gather when I click on an ad? (variant 54)", "label": "1. Data collection"}
-{"id": "2-065", "split": "val", "text": "Can business tools send customer events to Meta for ad targeting? (variant 56)", "label": "2. Data use & sharing"}
-{"id": "4-066", "split": "val", "text": "What are the rules for running ads or commercial promotions? (variant 39)", "label": "4. Content & account terms"}
-{"id": "4-029", "split": "train", "text": "What happens to my content if I delete my account?", "label": "4. Content & account terms"}
-{"id": "4-062", "split": "val", "text": "Does Meta limit its liability if the service goes down? (variant 46)", "label": "4. Content & account terms"}
-{"id": "2-062", "split": "val", "text": "Does Meta combine data from EU/EEA and non-EU regions? (variant 31)", "label": "2. Data use & sharing"}
-{"id": "4-008", "split": "train", "text": "What happens to my content if I delete my account? (variant 6)", "label": "4. Content & account terms"}
-{"id": "2-031", "split": "train", "text": "Does Meta share analytics with third-party measurement partners? (variant 29)", "label": "2. Data use & sharing"}
-{"id": "5-038", "split": "train", "text": "How do I fix a leaking sink pipe? (variant 51)", "label": "5. Out of scope"}
-{"id": "2-015", "split": "train", "text": "How does Meta use my payment details when I buy something? (variant 28)", "label": "2. Data use & sharing"}
-{"id": "5-070", "split": "test", "text": "What is the best recipe for sourdough bread? (variant 33)", "label": "5. Out of scope"}
-{"id": "4-035", "split": "train", "text": "What are developer responsibilities under Meta Platform Terms? (variant 40)", "label": "4. Content & account terms"}
-{"id": "5-039", "split": "train", "text": "How do I tune a guitar to standard tuning? (variant 14)", "label": "5. Out of scope"}
-{"id": "3-002", "split": "train", "text": "How do I stop Meta using my data for ads? (variant 16)", "label": "3. User rights & controls"}
-{"id": "2-019", "split": "train", "text": "Does Meta share my activity with advertisers in identifiable form? (variant 54)", "label": "2. Data use & sharing"}
-{"id": "1-062", "split": "val", "text": "Does Meta collect information about my network connection? (variant 45)", "label": "1. Data collection"}
-{"id": "2-039", "split": "train", "text": "Is my data used to train Meta AI?", "label": "2. Data use & sharing"}
-{"id": "2-049", "split": "train", "text": "Does Meta sell my personal information to data brokers? (variant 2)", "label": "2. Data use & sharing"}
-{"id": "5-057", "split": "val", "text": "What is the weather forecast in Paris this weekend? (variant 21)", "label": "5. Out of scope"}
-{"id": "2-059", "split": "val", "text": "How does Meta use my data to rank my feed and recommendations? (variant 55)", "label": "2. Data use & sharing"}
-{"id": "3-073", "split": "test", "text": "How can I access or correct personal data Meta holds about me? (variant 54)", "label": "3. User rights & controls"}
-{"id": "5-040", "split": "train", "text": "Who won the Champions League final last year? (variant 34)", "label": "5. Out of scope"}
-{"id": "3-021", "split": "train", "text": "How do I contact Meta's Data Protection Officer? (variant 23)", "label": "3. User rights & controls"}
-{"id": "3-010", "split": "train", "text": "How do I clear my off-Meta activity history? (variant 29)", "label": "3. User rights & controls"}
-{"id": "4-042", "split": "train", "text": "What content is prohibited under Commerce Policies? (variant 12)", "label": "4. Content & account terms"}
-{"id": "3-058", "split": "val", "text": "How can I appeal a content moderation or account decision? (variant 27)", "label": "3. User rights & controls"}
-{"id": "3-017", "split": "train", "text": "How do I object to my data being used for Meta AI training? (variant 19)", "label": "3. User rights & controls"}
-{"id": "4-032", "split": "train", "text": "What are the rules against hate speech or harassment in Community Standards? (variant 19)", "label": "4. Content & account terms"}
-{"id": "4-044", "split": "train", "text": "What are developer responsibilities under Meta Platform Terms? (variant 24)", "label": "4. Content & account terms"}
-{"id": "4-003", "split": "train", "text": "Can Meta modify its Terms of Service or policies? (variant 57)", "label": "4. Content & account terms"}
-{"id": "3-029", "split": "train", "text": "How do I withdraw consent I previously gave to Meta? (variant 26)", "label": "3. User rights & controls"}
-{"id": "4-058", "split": "val", "text": "Under what conditions can Meta suspend or disable my account?", "label": "4. Content & account terms"}
-{"id": "5-020", "split": "train", "text": "How do I tune a guitar to standard tuning? (variant 30)", "label": "5. Out of scope"}
-{"id": "2-077", "split": "test", "text": "Is my data used to train Meta AI? (variant 16)", "label": "2. Data use & sharing"}
-{"id": "2-045", "split": "train", "text": "When does Meta share information with law enforcement or regulators? (variant 52)", "label": "2. Data use & sharing"}
-{"id": "5-035", "split": "train", "text": "Who won the Champions League final last year? (variant 18)", "label": "5. Out of scope"}
-{"id": "3-048", "split": "train", "text": "Where can I manage my ad preferences and off-Meta activity?", "label": "3. User rights & controls"}
-{"id": "2-034", "split": "train", "text": "Does Meta combine data from EU/EEA and non-EU regions? (variant 15)", "label": "2. Data use & sharing"}
-{"id": "2-071", "split": "test", "text": "Can business tools send customer events to Meta for ad targeting? (variant 40)", "label": "2. Data use & sharing"}
-{"id": "1-048", "split": "train", "text": "Does Instagram know my location?", "label": "1. Data collection"}
-{"id": "1-009", "split": "train", "text": "Does Meta record my interactions with Meta AI chats?", "label": "1. Data collection"}
-{"id": "3-070", "split": "test", "text": "How do I object to my data being used for Meta AI training? (variant 3)", "label": "3. User rights & controls"}
-{"id": "4-012", "split": "train", "text": "How are disputes between users and Meta resolved?", "label": "4. Content & account terms"}
-{"id": "5-045", "split": "train", "text": "How do I configure nginx as a reverse proxy?", "label": "5. Out of scope"}
-{"id": "5-011", "split": "train", "text": "Translate this paragraph into Spanish for me. (variant 4)", "label": "5. Out of scope"}
-{"id": "4-004", "split": "train", "text": "How does Meta handle copyright infringement claims? (variant 26)", "label": "4. Content & account terms"}
-{"id": "5-034", "split": "train", "text": "Who won the Champions League final last year? (variant 2)", "label": "5. Out of scope"}
-{"id": "5-077", "split": "test", "text": "Explain how photosynthesis works in plants. (variant 6)", "label": "5. Out of scope"}
-{"id": "5-069", "split": "test", "text": "How do I fix a leaking sink pipe? (variant 35)", "label": "5. Out of scope"}
-{"id": "4-045", "split": "train", "text": "What license do I grant Meta when I upload content? (variant 49)", "label": "4. Content & account terms"}
-{"id": "4-011", "split": "train", "text": "What are the rules against hate speech or harassment in Community Standards? (variant 35)", "label": "4. Content & account terms"}
-{"id": "3-049", "split": "train", "text": "How can I appeal a content moderation or account decision? (variant 43)", "label": "3. User rights & controls"}
-{"id": "5-049", "split": "train", "text": "What are the symptoms of seasonal allergies?", "label": "5. Out of scope"}
-{"id": "2-044", "split": "train", "text": "When does Meta share information with law enforcement or regulators? (variant 20)", "label": "2. Data use & sharing"}
-{"id": "1-044", "split": "train", "text": "What information does Meta gather when I click on an ad? (variant 22)", "label": "1. Data collection"}
-{"id": "2-018", "split": "train", "text": "Are WhatsApp messages used to train generative AI models? (variant 27)", "label": "2. Data use & sharing"}
-{"id": "4-025", "split": "train", "text": "What happens to my content if I delete my account? (variant 22)", "label": "4. Content & account terms"}
+{"id": "3-065", "split": "val", "text": "How do I permanently delete my Facebook account?", "label": "3. User rights & controls"}
+{"id": "1-047", "split": "train", "text": "how long do they keep my stories after they disappear", "label": "1. Data collection"}
+{"id": "3-057", "split": "val", "text": "How do I unlink my Instagram and Facebook accounts?", "label": "3. User rights & controls"}
+{"id": "5-078", "split": "test", "text": "Where is Meta's headquarters?", "label": "5. Out of scope"}
+{"id": "3-062", "split": "val", "text": "How do I make my Instagram account private?", "label": "3. User rights & controls"}
+{"id": "5-063", "split": "val", "text": "How do I recover a deleted file on my computer?", "label": "5. Out of scope"}
+{"id": "3-055", "split": "train", "text": "How do I stop receiving marketing emails from Meta?", "label": "3. User rights & controls"}
+{"id": "5-003", "split": "train", "text": "How do I grow tomatoes on a balcony?", "label": "5. Out of scope"}
+{"id": "1-007", "split": "train", "text": "How does Meta log my IP address and browser type?", "label": "1. Data collection"}
+{"id": "5-038", "split": "train", "text": "How do I play the Instagram notes feature?", "label": "5. Out of scope"}
+{"id": "1-033", "split": "train", "text": "Does Meta collect information about my mood or emotions from what I post?", "label": "1. Data collection"}
+{"id": "4-002", "split": "train", "text": "Under what conditions can Meta suspend my account?", "label": "4. Content & account terms"}
+{"id": "1-043", "split": "train", "text": "Does Meta gather data on how fast I scroll?", "label": "1. Data collection"}
+{"id": "2-024", "split": "train", "text": "How does Meta use my payment details when I buy something?", "label": "2. Data use & sharing"}
+{"id": "4-031", "split": "train", "text": "What happens if I don't accept updated terms?", "label": "4. Content & account terms"}
+{"id": "5-068", "split": "val", "text": "How do I start a podcast?", "label": "5. Out of scope"}
+{"id": "1-008", "split": "train", "text": "Does Meta collect data from my smart glasses camera?", "label": "1. Data collection"}
+{"id": "2-069", "split": "test", "text": "When does Meta share information with law enforcement?", "label": "2. Data use & sharing"}
+{"id": "2-032", "split": "train", "text": "Does Meta use information about me from my friends to target ads?", "label": "2. Data use & sharing"}
+{"id": "4-009", "split": "train", "text": "What are the terms for using Meta AI?", "label": "4. Content & account terms"}
+{"id": "4-012", "split": "train", "text": "Can I let someone else use my account?", "label": "4. Content & account terms"}
+{"id": "5-057", "split": "val", "text": "How do I add music to my Instagram story?", "label": "5. Out of scope"}
+{"id": "3-071", "split": "test", "text": "Where can I see what data Meta has on me?", "label": "3. User rights & controls"}
+{"id": "2-060", "split": "val", "text": "Can Meta transfer my data to the United States?", "label": "2. Data use & sharing"}
+{"id": "2-058", "split": "val", "text": "Does Meta share my data with advertising agencies?", "label": "2. Data use & sharing"}
+{"id": "5-035", "split": "train", "text": "How do I change the font in Word?", "label": "5. Out of scope"}
+{"id": "3-003", "split": "train", "text": "How can I limit what information is visible to the public?", "label": "3. User rights & controls"}
+{"id": "5-072", "split": "test", "text": "How do I make my Instagram reels go viral?", "label": "5. Out of scope"}
+{"id": "5-046", "split": "train", "text": "How do I use filters in Instagram stories?", "label": "5. Out of scope"}
+{"id": "3-080", "split": "test", "text": "How do I turn off the microphone access for Instagram?", "label": "3. User rights & controls"}
+{"id": "2-043", "split": "train", "text": "Does Meta use my information to send me marketing emails?", "label": "2. Data use & sharing"}
+{"id": "4-073", "split": "test", "text": "What can't I sell on Facebook Marketplace?", "label": "4. Content & account terms"}
+{"id": "4-011", "split": "train", "text": "Which court handles disputes with Meta if I live in the EU?", "label": "4. Content & account terms"}
+{"id": "1-006", "split": "train", "text": "Which sensors on my phone does the Facebook app access?", "label": "1. Data collection"}
+{"id": "2-070", "split": "test", "text": "Does Meta share my information with app developers I connect to?", "label": "2. Data use & sharing"}
+{"id": "2-020", "split": "train", "text": "Who can see the information I share in Meta AI chats?", "label": "2. Data use & sharing"}
+{"id": "5-071", "split": "test", "text": "What is the weather forecast in Paris this weekend?", "label": "5. Out of scope"}
+{"id": "5-054", "split": "train", "text": "How tall is the Eiffel Tower?", "label": "5. Out of scope"}
+{"id": "1-016", "split": "train", "text": "What data do Meta's Audience Network partners send back to Meta?", "label": "1. Data collection"}
+{"id": "4-068", "split": "val", "text": "What are the rules for selling animals on Marketplace?", "label": "4. Content & account terms"}
+{"id": "2-040", "split": "train", "text": "Does Meta share data with its other companies like Oculus?", "label": "2. Data use & sharing"}
+{"id": "3-021", "split": "train", "text": "Can I file a complaint with a data protection authority about Meta?", "label": "3. User rights & controls"}
+{"id": "2-005", "split": "train", "text": "Does Meta share my identity with advertisers?", "label": "2. Data use & sharing"}
+{"id": "2-025", "split": "train", "text": "Does Meta sell my personal information to data brokers?", "label": "2. Data use & sharing"}
+{"id": "4-014", "split": "train", "text": "can i get banned for posting memes", "label": "4. Content & account terms"}
+{"id": "1-017", "split": "train", "text": "Does Meta store the drafts of messages I never sent?", "label": "1. Data collection"}
+{"id": "1-055", "split": "train", "text": "Can Meta see the files I share in Messenger?", "label": "1. Data collection"}
+{"id": "1-040", "split": "train", "text": "Does WhatsApp collect my contact list?", "label": "1. Data collection"}
+{"id": "4-007", "split": "train", "text": "Am I allowed to have two Facebook accounts?", "label": "4. Content & account terms"}
+{"id": "4-076", "split": "test", "text": "Can Meta use my name and profile picture next to ads?", "label": "4. Content & account terms"}
+{"id": "5-074", "split": "test", "text": "How does castling work in chess?", "label": "5. Out of scope"}
+{"id": "4-063", "split": "val", "text": "Can I sell my Instagram account?", "label": "4. Content & account terms"}
+{"id": "5-060", "split": "val", "text": "How do I get more followers on Instagram?", "label": "5. Out of scope"}
+{"id": "2-059", "split": "val", "text": "Does Meta use my data to personalize Meta AI responses?", "label": "2. Data use & sharing"}
+{"id": "5-045", "split": "train", "text": "Help me write a cover letter for a marketing role.", "label": "5. Out of scope"}
+{"id": "2-006", "split": "train", "text": "Does Meta use my likes to guess my political views for ads?", "label": "2. Data use & sharing"}
+{"id": "1-070", "split": "test", "text": "How long does Meta keep my account data?", "label": "1. Data collection"}
+{"id": "1-061", "split": "val", "text": "What information is gathered about me when I use Meta Pay?", "label": "1. Data collection"}
+{"id": "1-074", "split": "test", "text": "Does Meta collect information about my network connection?", "label": "1. Data collection"}
+{"id": "3-023", "split": "train", "text": "How do I disconnect off-Meta activity in the future?", "label": "3. User rights & controls"}
+{"id": "5-005", "split": "train", "text": "How do I schedule posts on a Facebook Page?", "label": "5. Out of scope"}
+{"id": "2-033", "split": "train", "text": "Does Meta share my information with other users when I use Facebook Dating?", "label": "2. Data use & sharing"}
+{"id": "5-077", "split": "test", "text": "What's the Spotify privacy policy?", "label": "5. Out of scope"}
+{"id": "1-062", "split": "val", "text": "How long is deleted content retained in backups?", "label": "1. Data collection"}
+{"id": "4-061", "split": "val", "text": "What happens if I break the community standards?", "label": "4. Content & account terms"}
+{"id": "2-045", "split": "train", "text": "When does Meta disclose data in response to a court order?", "label": "2. Data use & sharing"}
+{"id": "5-016", "split": "train", "text": "What is Mark Zuckerberg's net worth?", "label": "5. Out of scope"}
+{"id": "1-071", "split": "test", "text": "Does Meta collect data about my children if they appear in my photos?", "label": "1. Data collection"}
+{"id": "3-004", "split": "train", "text": "Can I stop Meta from showing my profile in search engines?", "label": "3. User rights & controls"}
+{"id": "5-002", "split": "train", "text": "How do I tune a guitar?", "label": "5. Out of scope"}
+{"id": "3-078", "split": "test", "text": "How do I review why I am seeing a particular ad?", "label": "3. User rights & controls"}
+{"id": "1-067", "split": "val", "text": "Does Meta collect data about people who don't even have an account?", "label": "1. Data collection"}
+{"id": "4-023", "split": "train", "text": "Can Meta change its Terms of Service?", "label": "4. Content & account terms"}
+{"id": "5-048", "split": "train", "text": "Explain how photosynthesis works in plants.", "label": "5. Out of scope"}
+{"id": "3-031", "split": "train", "text": "How do I manage permissions for the Facebook app on my phone?", "label": "3. User rights & controls"}
+{"id": "1-041", "split": "train", "text": "What information does Meta gather when I click on an ad?", "label": "1. Data collection"}
+{"id": "5-026", "split": "train", "text": "hello", "label": "5. Out of scope"}
+{"id": "2-061", "split": "val", "text": "Can Meta use my data for research and innovation?", "label": "2. Data use & sharing"}
+{"id": "4-034", "split": "train", "text": "Can I post content I don't own the rights to?", "label": "4. Content & account terms"}
+{"id": "2-050", "split": "train", "text": "are my instagram photos used to train ai", "label": "2. Data use & sharing"}
+{"id": "3-025", "split": "train", "text": "Where do I go to manage my privacy settings?", "label": "3. User rights & controls"}
+{"id": "5-028", "split": "train", "text": "Who founded Microsoft?", "label": "5. Out of scope"}
+{"id": "5-032", "split": "train", "text": "Is LinkedIn's user agreement different from Twitter's?", "label": "5. Out of scope"}
+{"id": "3-034", "split": "train", "text": "How do I block Meta trackers in my browser?", "label": "3. User rights & controls"}
+{"id": "5-037", "split": "train", "text": "How many people use Instagram?", "label": "5. Out of scope"}
+{"id": "2-073", "split": "test", "text": "Is data from my Quest headset used for ads?", "label": "2. Data use & sharing"}
+{"id": "2-064", "split": "val", "text": "Does Instagram share data with Facebook?", "label": "2. Data use & sharing"}
+{"id": "5-006", "split": "train", "text": "Who won the Champions League final last year?", "label": "5. Out of scope"}
+{"id": "5-079", "split": "test", "text": "How do I calculate compound interest in Excel?", "label": "5. Out of scope"}
+{"id": "3-066", "split": "val", "text": "Can I object to my data being transferred outside the EU?", "label": "3. User rights & controls"}
+{"id": "4-037", "split": "train", "text": "How does Meta handle copyright infringement claims?", "label": "4. Content & account terms"}
+{"id": "1-035", "split": "train", "text": "is facebook listening to me through my microphone", "label": "1. Data collection"}
+{"id": "4-015", "split": "train", "text": "Does Meta notify users when the terms change?", "label": "4. Content & account terms"}
+{"id": "1-032", "split": "train", "text": "Does Meta collect biometric data from my photos or videos?", "label": "1. Data collection"}
+{"id": "3-058", "split": "val", "text": "How do I stop Instagram from recommending my account to others?", "label": "3. User rights & controls"}
+{"id": "4-060", "split": "val", "text": "are hate symbols banned on facebook", "label": "4. Content & account terms"}
+{"id": "5-024", "split": "train", "text": "How much does a Meta Quest 3 cost?", "label": "5. Out of scope"}
+{"id": "5-007", "split": "train", "text": "How do I write a SQL join?", "label": "5. Out of scope"}
+{"id": "2-039", "split": "train", "text": "How does Meta decide which people to suggest as friends?", "label": "2. Data use & sharing"}
+{"id": "2-053", "split": "train", "text": "How does Meta use my data in the subscription for no ads?", "label": "2. Data use & sharing"}
+{"id": "4-008", "split": "train", "text": "Can I share someone else's private information?", "label": "4. Content & account terms"}
+{"id": "3-046", "split": "train", "text": "How do I delete a post permanently?", "label": "3. User rights & controls"}
+{"id": "1-046", "split": "train", "text": "Does Meta collect the metadata of my WhatsApp messages?", "label": "1. Data collection"}
+{"id": "1-057", "split": "val", "text": "what info does meta get from my camera roll", "label": "1. Data collection"}
+{"id": "2-029", "split": "train", "text": "Can my employer get my data from Meta?", "label": "2. Data use & sharing"}
+{"id": "3-040", "split": "train", "text": "How do I delete my Meta AI chat history?", "label": "3. User rights & controls"}
+{"id": "1-028", "split": "train", "text": "Does Facebook collect information on what I type in the search bar even if I don't hit enter?", "label": "1. Data collection"}
+{"id": "4-013", "split": "train", "text": "Can I promote gambling in a Facebook ad?", "label": "4. Content & account terms"}
+{"id": "4-075", "split": "test", "text": "Can I post a screenshot of someone's message?", "label": "4. Content & account terms"}
+{"id": "4-039", "split": "train", "text": "Can I use Meta trademarks in my app?", "label": "4. Content & account terms"}
+{"id": "3-033", "split": "train", "text": "How do I delete my WhatsApp account?", "label": "3. User rights & controls"}
+{"id": "3-069", "split": "test", "text": "Can I request that Meta stop profiling me?", "label": "3. User rights & controls"}
+{"id": "1-002", "split": "train", "text": "Is the content of my Messenger chats collected?", "label": "1. Data collection"}
+{"id": "5-001", "split": "train", "text": "What does TikTok's privacy policy say about my data?", "label": "5. Out of scope"}
+{"id": "4-055", "split": "train", "text": "Is impersonation of a public figure allowed?", "label": "4. Content & account terms"}
+{"id": "4-016", "split": "train", "text": "Is nudity allowed on Instagram?", "label": "4. Content & account terms"}
+{"id": "1-063", "split": "val", "text": "What information is recorded when I report a post?", "label": "1. Data collection"}
+{"id": "5-031", "split": "train", "text": "How do I become a social media manager?", "label": "5. Out of scope"}
+{"id": "2-047", "split": "train", "text": "Does Meta use my activity on other websites to show me ads?", "label": "2. Data use & sharing"}
+{"id": "4-050", "split": "train", "text": "What is the minimum age to create a Facebook account?", "label": "4. Content & account terms"}
+{"id": "3-019", "split": "train", "text": "How do I deactivate my account temporarily?", "label": "3. User rights & controls"}
+{"id": "5-059", "split": "val", "text": "Explain blockchain in simple terms.", "label": "5. Out of scope"}
+{"id": "1-050", "split": "train", "text": "What kind of information does Meta collect when I join a group?", "label": "1. Data collection"}
+{"id": "2-068", "split": "val", "text": "How does Meta use information from cookies?", "label": "2. Data use & sharing"}
+{"id": "3-002", "split": "train", "text": "How can I correct personal data Meta holds about me?", "label": "3. User rights & controls"}
+{"id": "5-013", "split": "train", "text": "Write a poem about the sea.", "label": "5. Out of scope"}
+{"id": "2-027", "split": "train", "text": "Does Meta use my information to decide which content to remove?", "label": "2. Data use & sharing"}
+{"id": "5-027", "split": "train", "text": "What are Meta's quarterly revenue figures?", "label": "5. Out of scope"}
+{"id": "1-038", "split": "train", "text": "What data does Meta receive when I log in to another app with Facebook?", "label": "1. Data collection"}
+{"id": "4-004", "split": "train", "text": "What are the rules for adult sexual solicitation?", "label": "4. Content & account terms"}
+{"id": "2-046", "split": "train", "text": "Does Meta share my data with integrity partners?", "label": "2. Data use & sharing"}
+{"id": "1-024", "split": "train", "text": "Does Meta collect data when I use Facebook Marketplace?", "label": "1. Data collection"}
+{"id": "5-025", "split": "train", "text": "What is the speed of light?", "label": "5. Out of scope"}
+{"id": "5-066", "split": "val", "text": "How do I set up WhatsApp on a new phone?", "label": "5. Out of scope"}
+{"id": "2-022", "split": "train", "text": "Does Meta share my data with companies it acquires?", "label": "2. Data use & sharing"}
+{"id": "2-036", "split": "train", "text": "Does Meta use my Marketplace listings for anything else?", "label": "2. Data use & sharing"}
+{"id": "4-057", "split": "val", "text": "What terms apply to Meta Verified?", "label": "4. Content & account terms"}
+{"id": "2-041", "split": "train", "text": "why do i get ads for things i searched on google", "label": "2. Data use & sharing"}
+{"id": "1-048", "split": "train", "text": "Does Facebook keep my old profile pictures forever?", "label": "1. Data collection"}
+{"id": "3-012", "split": "train", "text": "How do I exercise my GDPR right of access?", "label": "3. User rights & controls"}
+{"id": "4-024", "split": "train", "text": "Does Meta limit its liability if the service goes down?", "label": "4. Content & account terms"}
+{"id": "2-066", "split": "val", "text": "Does Meta share my location with my friends?", "label": "2. Data use & sharing"}
+{"id": "1-044", "split": "train", "text": "What data is collected when I use a Quest VR headset?", "label": "1. Data collection"}
+{"id": "2-007", "split": "train", "text": "How does Meta use my data to measure ad performance?", "label": "2. Data use & sharing"}
+{"id": "4-003", "split": "train", "text": "Can I use a Page to represent a business I don't own?", "label": "4. Content & account terms"}
+{"id": "4-077", "split": "test", "text": "Is bullying a reason for account removal?", "label": "4. Content & account terms"}
+{"id": "2-030", "split": "train", "text": "How does Meta use my information to provide customer support?", "label": "2. Data use & sharing"}
+{"id": "4-067", "split": "val", "text": "What are the rules for posting graphic violence?", "label": "4. Content & account terms"}
+{"id": "3-067", "split": "val", "text": "How long does it take for my account to be deleted after I request it?", "label": "3. User rights & controls"}
+{"id": "3-079", "split": "test", "text": "Can I object to Meta processing my data for legitimate interests?", "label": "3. User rights & controls"}
+{"id": "3-005", "split": "train", "text": "How do I contact Meta about a privacy question?", "label": "3. User rights & controls"}
+{"id": "4-064", "split": "val", "text": "What are the rules for running ads?", "label": "4. Content & account terms"}
+{"id": "5-058", "split": "val", "text": "How do I invest in index funds?", "label": "5. Out of scope"}
+{"id": "2-067", "split": "val", "text": "Can Meta share my data with fact-checkers?", "label": "2. Data use & sharing"}
+{"id": "2-076", "split": "test", "text": "Does Meta share data with Microsoft or Google?", "label": "2. Data use & sharing"}
+{"id": "4-069", "split": "test", "text": "Can I be banned for something I posted years ago?", "label": "4. Content & account terms"}
+{"id": "4-041", "split": "train", "text": "What are the rules for suicide and self-injury content?", "label": "4. Content & account terms"}
+{"id": "3-048", "split": "train", "text": "Can I choose not to see ads based on my activity on partner sites?", "label": "3. User rights & controls"}
+{"id": "2-075", "split": "test", "text": "Is my data shared when Meta is sold or merges with another company?", "label": "2. Data use & sharing"}
+{"id": "2-010", "split": "train", "text": "How is my data used to show sponsored posts in my feed?", "label": "2. Data use & sharing"}
+{"id": "3-035", "split": "train", "text": "How do I remove third-party apps connected to my Facebook?", "label": "3. User rights & controls"}
+{"id": "3-056", "split": "train", "text": "How do I object to my data being used for Meta AI training?", "label": "3. User rights & controls"}
+{"id": "5-040", "split": "train", "text": "How do I bake chocolate chip cookies?", "label": "5. Out of scope"}
+{"id": "5-064", "split": "val", "text": "How do vaccines work?", "label": "5. Out of scope"}
+{"id": "4-044", "split": "train", "text": "Can my account be disabled for impersonating someone?", "label": "4. Content & account terms"}
+{"id": "2-072", "split": "test", "text": "Does Meta share my data with partners in countries without adequate protection?", "label": "2. Data use & sharing"}
+{"id": "3-047", "split": "train", "text": "What privacy controls exist for teen accounts?", "label": "3. User rights & controls"}
+{"id": "3-008", "split": "train", "text": "What controls do I have over Meta AI using my data?", "label": "3. User rights & controls"}
+{"id": "3-050", "split": "train", "text": "How do I stop my posts from being used to train AI?", "label": "3. User rights & controls"}
+{"id": "2-079", "split": "test", "text": "How does Meta use my data to fight spam and fake accounts?", "label": "2. Data use & sharing"}
+{"id": "4-020", "split": "train", "text": "Are AI-generated images I make with Meta AI mine?", "label": "4. Content & account terms"}
+{"id": "2-074", "split": "test", "text": "How does Meta use my voice data?", "label": "2. Data use & sharing"}
+{"id": "1-064", "split": "val", "text": "What device signals does Instagram collect for security?", "label": "1. Data collection"}
+{"id": "4-080", "split": "test", "text": "What happens to my account when I die?", "label": "4. Content & account terms"}
+{"id": "5-012", "split": "train", "text": "What's the difference between a virus and a bacterium?", "label": "5. Out of scope"}
+{"id": "5-019", "split": "train", "text": "What should I name my cat?", "label": "5. Out of scope"}
+{"id": "5-065", "split": "val", "text": "Can Apple see my iMessages?", "label": "5. Out of scope"}
+{"id": "5-061", "split": "val", "text": "How does Google use my search history for ads?", "label": "5. Out of scope"}
+{"id": "2-021", "split": "train", "text": "does meta sell data", "label": "2. Data use & sharing"}
+{"id": "4-036", "split": "train", "text": "Is it allowed to post violent content to raise awareness?", "label": "4. Content & account terms"}
+{"id": "4-027", "split": "train", "text": "What content is not allowed in ads?", "label": "4. Content & account terms"}
+{"id": "1-001", "split": "train", "text": "Does Meta gather information from public sources about me?", "label": "1. Data collection"}
+{"id": "4-079", "split": "test", "text": "Is it against the rules to create a parody account?", "label": "4. Content & account terms"}
+{"id": "1-023", "split": "train", "text": "Can Meta see my phone's battery level and signal strength?", "label": "1. Data collection"}
+{"id": "2-051", "split": "train", "text": "Does Meta share information with service providers and vendors?", "label": "2. Data use & sharing"}
+{"id": "2-018", "split": "train", "text": "who does facebook share my data with", "label": "2. Data use & sharing"}
+{"id": "4-056", "split": "train", "text": "What restrictions apply to developers accessing Meta data?", "label": "4. Content & account terms"}
+{"id": "3-038", "split": "train", "text": "Can I ask Meta to restrict how it processes my data?", "label": "3. User rights & controls"}
+{"id": "5-010", "split": "train", "text": "What's the Amazon return policy?", "label": "5. Out of scope"}
+{"id": "4-022", "split": "train", "text": "Can I use automated tools to post on Facebook?", "label": "4. Content & account terms"}
+{"id": "4-071", "split": "test", "text": "Who is responsible if I lose content stored on Meta?", "label": "4. Content & account terms"}
+{"id": "3-064", "split": "val", "text": "What rights do California residents have over their data?", "label": "3. User rights & controls"}
+{"id": "3-001", "split": "train", "text": "How do I turn off location history?", "label": "3. User rights & controls"}
+{"id": "3-017", "split": "train", "text": "How do I disable face recognition?", "label": "3. User rights & controls"}
+{"id": "3-063", "split": "val", "text": "What can I do if a Meta account was created using my photos?", "label": "3. User rights & controls"}
+{"id": "4-066", "split": "val", "text": "What happens to my content if I delete my account?", "label": "4. Content & account terms"}
+{"id": "5-036", "split": "train", "text": "How do I take a screenshot on Windows?", "label": "5. Out of scope"}
+{"id": "5-073", "split": "test", "text": "What is the best laptop for students?", "label": "5. Out of scope"}
+{"id": "2-056", "split": "train", "text": "Is my data used for Meta's own marketing?", "label": "2. Data use & sharing"}
+{"id": "4-058", "split": "val", "text": "Can Meta terminate my account at any time?", "label": "4. Content & account terms"}
+{"id": "5-043", "split": "train", "text": "How do I learn French quickly?", "label": "5. Out of scope"}
+{"id": "2-054", "split": "train", "text": "Can Meta use my photos in its own advertising?", "label": "2. Data use & sharing"}
+{"id": "1-060", "split": "val", "text": "Does Meta track which websites I visit through like buttons?", "label": "1. Data collection"}
+{"id": "1-015", "split": "train", "text": "does whatsapp read my messages", "label": "1. Data collection"}
+{"id": "3-010", "split": "train", "text": "How do I revoke an app's access to my data?", "label": "3. User rights & controls"}
+{"id": "4-035", "split": "train", "text": "What does the Terms of Service say about intellectual property?", "label": "4. Content & account terms"}
+{"id": "5-055", "split": "train", "text": "How do I go live on Facebook?", "label": "5. Out of scope"}
+{"id": "4-021", "split": "train", "text": "How does Meta handle trademark complaints?", "label": "4. Content & account terms"}
+{"id": "5-009", "split": "train", "text": "What is the capital city of Australia?", "label": "5. Out of scope"}
+{"id": "5-029", "split": "train", "text": "How do I fix a leaking sink pipe?", "label": "5. Out of scope"}
+{"id": "5-020", "split": "train", "text": "What are the symptoms of seasonal allergies?", "label": "5. Out of scope"}
+{"id": "1-036", "split": "train", "text": "What information does Meta collect about me from my friends' activity?", "label": "1. Data collection"}
+{"id": "2-063", "split": "val", "text": "Does Meta share my WhatsApp business chats with the business's providers?", "label": "2. Data use & sharing"}
+{"id": "3-009", "split": "train", "text": "how do i get my data out of instagram", "label": "3. User rights & controls"}
+{"id": "3-045", "split": "train", "text": "How do I get a copy of the information Meta used to show me ads?", "label": "3. User rights & controls"}
+{"id": "2-019", "split": "train", "text": "Is my age used to decide which ads I see?", "label": "2. Data use & sharing"}
+{"id": "5-018", "split": "train", "text": "What is the Metaverse?", "label": "5. Out of scope"}
+{"id": "5-044", "split": "train", "text": "What phone should I buy in 2025?", "label": "5. Out of scope"}
+{"id": "2-035", "split": "train", "text": "How does Meta use my public posts and comments?", "label": "2. Data use & sharing"}
+{"id": "2-037", "split": "train", "text": "Does Meta share my phone number with other users?", "label": "2. Data use & sharing"}
+{"id": "2-077", "split": "test", "text": "Does Meta use my content to train image generation models?", "label": "2. Data use & sharing"}
+{"id": "3-020", "split": "train", "text": "how to turn off personalized ads on instagram", "label": "3. User rights & controls"}
+{"id": "3-076", "split": "test", "text": "How do I report a privacy violation to Meta?", "label": "3. User rights & controls"}
+{"id": "2-023", "split": "train", "text": "Is my health information used for ad targeting?", "label": "2. Data use & sharing"}
+{"id": "2-034", "split": "train", "text": "How does Meta share data across Facebook, Instagram, and WhatsApp?", "label": "2. Data use & sharing"}
+{"id": "4-001", "split": "train", "text": "Am I allowed to reverse engineer Meta's apps?", "label": "4. Content & account terms"}
+{"id": "1-020", "split": "train", "text": "What device information does Meta collect when I use Facebook?", "label": "1. Data collection"}
+{"id": "3-036", "split": "train", "text": "Where can I review my privacy checkup?", "label": "3. User rights & controls"}
+{"id": "1-056", "split": "train", "text": "How long does Meta store cookies on my browser?", "label": "1. Data collection"}
+{"id": "2-002", "split": "train", "text": "Do advertisers get reports that include my personal data?", "label": "2. Data use & sharing"}
+{"id": "2-057", "split": "val", "text": "Does Meta share analytics with third-party measurement partners?", "label": "2. Data use & sharing"}
+{"id": "5-056", "split": "train", "text": "what time is it in tokyo", "label": "5. Out of scope"}
+{"id": "5-023", "split": "train", "text": "Who is the CEO of Meta?", "label": "5. Out of scope"}
+{"id": "3-051", "split": "train", "text": "Can I subscribe to use Facebook without ads?", "label": "3. User rights & controls"}
+{"id": "3-011", "split": "train", "text": "How can I download a copy of my Meta information?", "label": "3. User rights & controls"}
+{"id": "2-012", "split": "train", "text": "Does Meta use my posts to improve its translation features?", "label": "2. Data use & sharing"}
+{"id": "1-013", "split": "train", "text": "Does Meta collect my Bluetooth signals?", "label": "1. Data collection"}
+{"id": "3-052", "split": "train", "text": "How can I see which advertisers uploaded my contact information?", "label": "3. User rights & controls"}
+{"id": "2-011", "split": "train", "text": "Will my public posts be used to train Llama?", "label": "2. Data use & sharing"}
+{"id": "2-004", "split": "train", "text": "Can Meta use my content to improve its products?", "label": "2. Data use & sharing"}
+{"id": "2-042", "split": "train", "text": "Does Meta use facial recognition data for anything?", "label": "2. Data use & sharing"}
+{"id": "1-080", "split": "test", "text": "What data does Threads collect from my Instagram profile?", "label": "1. Data collection"}
+{"id": "4-078", "split": "test", "text": "What is an Instagram strike?", "label": "4. Content & account terms"}
+{"id": "3-049", "split": "train", "text": "Where can I manage my ad preferences?", "label": "3. User rights & controls"}
+{"id": "4-047", "split": "train", "text": "Is Meta liable for losses caused by using its products?", "label": "4. Content & account terms"}
+{"id": "3-022", "split": "train", "text": "How do I see and change my ad topics?", "label": "3. User rights & controls"}
+{"id": "1-053", "split": "train", "text": "Does Meta collect information from cookies on websites that use Facebook Login?", "label": "1. Data collection"}
+{"id": "5-022", "split": "train", "text": "What is GDPR in general?", "label": "5. Out of scope"}
+{"id": "2-048", "split": "train", "text": "Does Meta transfer my data outside the EU?", "label": "2. Data use & sharing"}
+{"id": "5-030", "split": "train", "text": "What's the best time to post on Instagram for engagement?", "label": "5. Out of scope"}
+{"id": "2-028", "split": "train", "text": "Does Meta use my messages to target ads?", "label": "2. Data use & sharing"}
+{"id": "3-024", "split": "train", "text": "Can I get human review of an automated decision about me?", "label": "3. User rights & controls"}
+{"id": "1-021", "split": "train", "text": "Does Meta keep records of the ads I hid?", "label": "1. Data collection"}
+{"id": "3-027", "split": "train", "text": "Can I limit how long Meta keeps my data?", "label": "3. User rights & controls"}
+{"id": "2-078", "split": "test", "text": "Why am I seeing ads about something I only talked about?", "label": "2. Data use & sharing"}
+{"id": "1-022", "split": "train", "text": "What does Meta collect about my use of Reels?", "label": "1. Data collection"}
+{"id": "1-066", "split": "val", "text": "Does Facebook collect my GPS location in the background?", "label": "1. Data collection"}
+{"id": "3-061", "split": "val", "text": "How do I hide my online status in Messenger?", "label": "3. User rights & controls"}
+{"id": "1-076", "split": "test", "text": "Does Instagram record how long I look at each post?", "label": "1. Data collection"}
+{"id": "5-080", "split": "test", "text": "When was Facebook founded?", "label": "5. Out of scope"}
+{"id": "4-059", "split": "val", "text": "What are the rules for coordinating harm?", "label": "4. Content & account terms"}
+{"id": "3-030", "split": "train", "text": "How do I turn off activity status?", "label": "3. User rights & controls"}
+{"id": "1-019", "split": "train", "text": "Does Meta store information about failed login attempts?", "label": "1. Data collection"}
+{"id": "4-040", "split": "train", "text": "Does Meta own the photos I post?", "label": "4. Content & account terms"}
+{"id": "1-077", "split": "test", "text": "How long does Meta retain my data after I delete my account?", "label": "1. Data collection"}
+{"id": "5-034", "split": "train", "text": "Can you help me with my maths homework?", "label": "5. Out of scope"}
+{"id": "1-039", "split": "train", "text": "How does Facebook figure out where I am if location services are off?", "label": "1. Data collection"}
+{"id": "1-058", "split": "val", "text": "Which identifiers does Meta collect from my phone, like advertising ID?", "label": "1. Data collection"}
+{"id": "1-005", "split": "train", "text": "What data do cookies on facebook.com store on my computer?", "label": "1. Data collection"}
+{"id": "4-048", "split": "train", "text": "What are the commercial terms for using Facebook for business?", "label": "4. Content & account terms"}
+{"id": "3-059", "split": "val", "text": "Can I ask Meta to correct wrong information it inferred about me?", "label": "3. User rights & controls"}
+{"id": "5-042", "split": "train", "text": "How do I cancel my Netflix subscription?", "label": "5. Out of scope"}
+{"id": "4-043", "split": "train", "text": "Can I use Meta's brand assets in my marketing?", "label": "4. Content & account terms"}

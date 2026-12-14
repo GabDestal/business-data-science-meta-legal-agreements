@@ -1,196 +1,139 @@
-"""Build a 400-example, 5-category scope dataset (280 train / 60 val / 60 test).
+"""Build the 5-category scope dataset from the hand-written TSV files.
+
+Inputs (human-readable, reviewed by the team):
+    data/eval/scope_examples.tsv   400 distinct questions, 80 per category
+    data/eval/scope_challenge.tsv  50 realistic, messier questions written separately
+
+Outputs:
+    data/eval/scope_data.jsonl       train / val / test (70 / 15 / 15, stratified)
+    data/eval/scope_challenge.jsonl  extra evaluation-only set, never used for training
+
+Guarantees, checked on every run (the script fails loudly otherwise):
+    * no exact duplicates (case/whitespace-insensitive) anywhere;
+    * no near-duplicates (word Jaccard >= 0.8) between train and val/test/challenge,
+      so the held-out score measures generalisation, not memorisation.
 
 Usage:
     python -m src.eval.build_scope_data
 """
 from __future__ import annotations
 
+import csv
 import json
 import random
 import re
 from collections import Counter
 from pathlib import Path
 
+from src.classifier.labels import CATEGORIES, label_from_code
 from src.collect.sources import REPO_ROOT
 
-OUT_PATH = REPO_ROOT / "data" / "eval" / "scope_data.jsonl"
+EVAL_DIR = REPO_ROOT / "data" / "eval"
+EXAMPLES_TSV = EVAL_DIR / "scope_examples.tsv"
+CHALLENGE_TSV = EVAL_DIR / "scope_challenge.tsv"
+OUT_PATH = EVAL_DIR / "scope_data.jsonl"
+CHALLENGE_OUT = EVAL_DIR / "scope_challenge.jsonl"
 
-CATEGORIES = [
-    "1. Data collection",
-    "2. Data use & sharing",
-    "3. User rights & controls",
-    "4. Content & account terms",
-    "5. Out of scope",
-]
-
-# ~80 seed prompts per category; expand with team-curated & paraphrased examples.
-SEED_EXAMPLES: dict[str, list[str]] = {
-    "1. Data collection": [
-        "Does Instagram know my location?",
-        "What device information does Meta collect when I use Facebook?",
-        "How does Meta collect data from third-party websites and apps?",
-        "What do Meta cookies track across browsers?",
-        "How long does Meta keep my account data?",
-        "Does WhatsApp collect my contact list?",
-        "What information does Meta gather when I click on an ad?",
-        "Does Meta collect biometric data from my photos or videos?",
-        "How does Meta log my IP address and browser type?",
-        "What data is collected when I use Meta Horizon or VR headsets?",
-        "Does Meta track my activity when I am logged out?",
-        "What information does Meta receive from business partners?",
-        "How long is deleted content retained in backups?",
-        "Does Meta collect information about my network connection?",
-        "What data does Threads collect from my Instagram profile?",
-        "Does Meta record my interactions with Meta AI chats?",
-    ] * 5,
-    "2. Data use & sharing": [
-        "Is my data used to train Meta AI?",
-        "How does Meta use my information to personalize ads?",
-        "Does Meta sell my personal information to data brokers?",
-        "How does Meta share data across Facebook, Instagram, and WhatsApp?",
-        "When does Meta share information with law enforcement or regulators?",
-        "How does Meta use my public posts and comments?",
-        "Does Meta share my activity with advertisers in identifiable form?",
-        "How does Meta use my data to rank my feed and recommendations?",
-        "Can business tools send customer events to Meta for ad targeting?",
-        "Does Meta share information with service providers and vendors?",
-        "How does Meta use information for safety, security, and integrity?",
-        "Are WhatsApp messages used to train generative AI models?",
-        "How does Meta use my payment details when I buy something?",
-        "Does Meta share analytics with third-party measurement partners?",
-        "How does Meta use my profile data for account suggestions?",
-        "Does Meta combine data from EU/EEA and non-EU regions?",
-    ] * 5,
-    "3. User rights & controls": [
-        "How do I stop Meta using my data for ads?",
-        "How can I download a copy of my Meta information?",
-        "How do I permanently delete my Facebook or Instagram account?",
-        "How do I object to my data being used for Meta AI training?",
-        "Where can I manage my ad preferences and off-Meta activity?",
-        "How do I opt out of non-essential cookies?",
-        "How can I access or correct personal data Meta holds about me?",
-        "How do I contact Meta's Data Protection Officer?",
-        "What privacy controls exist for teen and children's accounts?",
-        "How can I limit what information is visible to the public?",
-        "How do I withdraw consent I previously gave to Meta?",
-        "How can I appeal a content moderation or account decision?",
-        "How do I manage permissions for third-party apps connected to Meta?",
-        "How do I clear my off-Meta activity history?",
-        "What rights do EU/EEA or California users have under privacy notices?",
-        "How do I stop cross-app data sharing where available?",
-    ] * 5,
-    "4. Content & account terms": [
-        "Does Meta own the photos I post?",
-        "What license do I grant Meta when I upload content?",
-        "Under what conditions can Meta suspend or disable my account?",
-        "What are the rules against hate speech or harassment in Community Standards?",
-        "How are disputes between users and Meta resolved?",
-        "Can I use Meta trademarks or brand assets in my app?",
-        "What happens to my content if I delete my account?",
-        "What are the rules for running ads or commercial promotions?",
-        "What are developer responsibilities under Meta Platform Terms?",
-        "Can Meta modify its Terms of Service or policies?",
-        "How does Meta handle copyright infringement claims?",
-        "What are the age requirements to create a Meta account?",
-        "What content is prohibited under Commerce Policies?",
-        "What are the rules for automated data collection on Meta?",
-        "Does Meta limit its liability if the service goes down?",
-        "What terms apply to Meta Verified subscriptions?",
-    ] * 5,
-    "5. Out of scope": [
-        "Write me a Python script to sort a list.",
-        "What is the best recipe for sourdough bread?",
-        "Who won the Champions League final last year?",
-        "How do I fix a leaking sink pipe?",
-        "Translate this paragraph into Spanish for me.",
-        "What is the weather forecast in Paris this weekend?",
-        "Explain how photosynthesis works in plants.",
-        "Recommend a good sci-fi book to read.",
-        "How do I calculate compound interest in Excel?",
-        "What are the symptoms of seasonal allergies?",
-        "Give me a 20-minute bodyweight workout routine.",
-        "How do I configure nginx as a reverse proxy?",
-        "What is the capital city of Australia?",
-        "Help me write a cover letter for a marketing role.",
-        "How do I tune a guitar to standard tuning?",
-        "What are the rules of chess castling?",
-    ] * 5,
-}
+SPLIT_FRACTIONS = {"train": 0.70, "val": 0.15}  # remainder -> test
+NEAR_DUP_JACCARD = 0.8
+_WORD = re.compile(r"[a-z0-9']+")
 
 
-def _normalize(text: str) -> str:
+def normalize(text: str) -> str:
     return re.sub(r"\s+", " ", text.strip().lower())
 
 
-def build_dataset(target_total: int = 400, seed: int = 42) -> list[dict]:
+def tokens(text: str) -> set[str]:
+    return set(_WORD.findall(text.lower()))
+
+
+def jaccard(a: set[str], b: set[str]) -> float:
+    return len(a & b) / len(a | b) if a and b else 0.0
+
+
+def read_tsv(path: Path) -> list[dict]:
+    with open(path, encoding="utf-8", newline="") as f:
+        return [
+            {"text": r["text"].strip(), "label": label_from_code(r["label"])}
+            for r in csv.DictReader(f, delimiter="\t")
+            if r.get("text", "").strip()
+        ]
+
+
+def check_no_duplicates(rows: list[dict], name: str) -> None:
+    counts = Counter(normalize(r["text"]) for r in rows)
+    dups = [t for t, n in counts.items() if n > 1]
+    if dups:
+        raise ValueError(f"{name}: {len(dups)} duplicated texts, e.g. {dups[:3]}")
+
+
+def near_duplicates(train: list[dict], other: list[dict]) -> list[tuple[str, str, float]]:
+    train_toks = [(r["text"], tokens(r["text"])) for r in train]
+    hits = []
+    for r in other:
+        t = tokens(r["text"])
+        for text, tt in train_toks:
+            score = jaccard(t, tt)
+            if score >= NEAR_DUP_JACCARD:
+                hits.append((r["text"], text, score))
+    return hits
+
+
+def stratified_split(rows: list[dict], seed: int = 42) -> list[dict]:
     rng = random.Random(seed)
-    per_class = target_total // len(CATEGORIES)
-    rows: list[dict] = []
-    seen_texts: set[str] = set()
-
+    out: list[dict] = []
     for label in CATEGORIES:
-        raw_pool = list(SEED_EXAMPLES[label])
-        rng.shuffle(raw_pool)
-
-        unique_items: list[str] = []
-        for item in raw_pool:
-            norm = _normalize(item)
-            if norm not in seen_texts:
-                seen_texts.add(norm)
-                unique_items.append(item.strip())
-            if len(unique_items) >= per_class:
-                break
-
-        # Top up with numbered variations if seed list had fewer unique entries
-        idx_var = 1
-        while len(unique_items) < per_class:
-            base = SEED_EXAMPLES[label][idx_var % len(SEED_EXAMPLES[label])]
-            candidate = f"{base} (variant {idx_var})"
-            norm = _normalize(candidate)
-            if norm not in seen_texts:
-                seen_texts.add(norm)
-                unique_items.append(candidate)
-            idx_var += 1
-
-        rng.shuffle(unique_items)
-        n = len(unique_items)
-        n_train = int(round(0.70 * n))
-        n_val = int(round(0.15 * n))
-
-        for i, text in enumerate(unique_items):
-            if i < n_train:
-                split = "train"
-            elif i < n_train + n_val:
-                split = "val"
-            else:
-                split = "test"
-
-            rows.append(
-                {
-                    "id": f"{label[:1]}-{i+1:03d}",
-                    "split": split,
-                    "text": text,
-                    "label": label,
-                }
-            )
-
-    rng.shuffle(rows)
-    return rows
+        items = [r for r in rows if r["label"] == label]
+        rng.shuffle(items)
+        n = len(items)
+        n_train = round(SPLIT_FRACTIONS["train"] * n)
+        n_val = round(SPLIT_FRACTIONS["val"] * n)
+        for i, r in enumerate(items):
+            split = "train" if i < n_train else "val" if i < n_train + n_val else "test"
+            out.append({"id": f"{label[0]}-{i + 1:03d}", "split": split, **r})
+    rng.shuffle(out)
+    return out
 
 
-def main() -> None:
-    rows = build_dataset(target_total=400, seed=42)
-    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    with open(OUT_PATH, "w", encoding="utf-8") as f:
+def build(seed: int = 42) -> tuple[list[dict], list[dict]]:
+    examples = read_tsv(EXAMPLES_TSV)
+    challenge = read_tsv(CHALLENGE_TSV)
+    check_no_duplicates(examples + challenge, "examples + challenge")
+
+    rows = stratified_split(examples, seed=seed)
+    train = [r for r in rows if r["split"] == "train"]
+    held_out = [r for r in rows if r["split"] != "train"]
+    leaks = near_duplicates(train, held_out + challenge)
+    if leaks:
+        msg = "\n".join(f"  {a!r} ~ {b!r} ({s:.2f})" for a, b, s in leaks[:10])
+        raise ValueError(f"{len(leaks)} near-duplicates between train and held-out data:\n{msg}")
+
+    challenge_rows = [
+        {"id": f"c-{i + 1:03d}", "split": "challenge", **r} for i, r in enumerate(challenge)
+    ]
+    return rows, challenge_rows
+
+
+def write_jsonl(path: Path, rows: list[dict]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
         for r in rows:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
 
+
+def main() -> None:
+    rows, challenge = build()
+    write_jsonl(OUT_PATH, rows)
+    write_jsonl(CHALLENGE_OUT, challenge)
     print(f"Wrote {len(rows)} examples -> {OUT_PATH}")
-    split_counts = Counter(r["split"] for r in rows)
-    print("Splits:", dict(split_counts))
+    print(f"Wrote {len(challenge)} challenge examples -> {CHALLENGE_OUT}")
     for label in CATEGORIES:
         c = Counter(r["split"] for r in rows if r["label"] == label)
-        print(f"  {label:28s} | train={c['train']:2d}  val={c['val']:2d}  test={c['test']:2d}")
+        ch = sum(r["label"] == label for r in challenge)
+        print(
+            f"  {label:28s} | train={c['train']:2d}  val={c['val']:2d}  "
+            f"test={c['test']:2d}  challenge={ch:2d}"
+        )
 
 
 if __name__ == "__main__":

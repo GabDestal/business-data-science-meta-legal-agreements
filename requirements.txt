@@ -1,5 +1,16 @@
-# Pinned versions. ML dependencies (embeddings, vector index, transformers, gradio)
-# are added in the RAG / classifier / app PRs once the lab notebook stack is confirmed.
+# Runtime dependencies for the Gradio app (Hugging Face Space) and the pipeline scripts.
+# The Space installs exactly this file; `spaces` is preinstalled there (ZeroGPU).
+
+# --- models / app ---
+gradio
+torch
+transformers
+huggingface_hub
+numpy
+scikit-learn
+joblib
+openai
+python-dotenv
 
 # --- data collection (src/collect) ---
 beautifulsoup4==4.12.3
@@ -9,16 +20,3 @@ requests==2.32.3
 
 # --- dev ---
 pytest==8.3.3
-
-gradio
-torch
-transformers
-numpy
-scikit-learn
-joblib
-huggingface_hub
-beautifulsoup4
-lxml
-pypdf
-python-dotenv
-openai

@@ -1,15 +1,14 @@
 [project]
 name = "business-data-science-meta-legal-agreements"
 version = "0.1.0"
-description = "Add your description here"
+description = "RAG assistant + fine-tuned MiniLM scope classifier for Meta's published legal agreements"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "dotenv>=0.9.9",
     "gradio>=6.33.0",
     "joblib>=1.6.0",
     "openai>=3.65.0",
-    "pydotenv>=0.0.7",
+    "python-dotenv>=1.0",
     "scikit-learn>=1.9.1",
     "torch==2.13.0",
     "transformers>=5.26.0",

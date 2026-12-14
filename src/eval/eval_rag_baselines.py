@@ -31,6 +31,7 @@ ABSTAIN_PATTERNS = [
     r"do not contain enough information",
     r"can only answer questions about meta's",
     r"outside that scope",
+    r"don.t have information about this in meta.s published agreements",
 ]
 
 
@@ -131,7 +132,7 @@ def main() -> None:
     parser.add_argument("--dataset", type=Path, default=DEFAULT_TEST_PATH)
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT_PATH)
     parser.add_argument("--top-k", type=int, default=3)
-    parser.add_argument("--min-similarity", type=float, default=0.12)
+    parser.add_argument("--min-similarity", type=float, default=0.70)
     parser.add_argument("--model", type=str, default=None)
     parser.add_argument("--sleep", type=float, default=0.5, help="Pause between API calls")
     args = parser.parse_args()
