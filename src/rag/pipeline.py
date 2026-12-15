@@ -117,10 +117,10 @@ class PolicyRAG:
         model: str | None = None,
     ) -> dict[str, Any]:
         # Retrieve unfiltered so the true top similarity is reported even on refusals.
+        scope = self.classify(query)
         candidates = self.retriever.retrieve(query, top_k=top_k, min_similarity=-1.0)
         top_sim = float(candidates[0]["score"]) if candidates else 0.0
         chunks = [c for c in candidates if float(c["score"]) >= self.min_similarity]
-        scope = self.classify(query)
         result: dict[str, Any] = {
             "scope_label": scope["label"],
             "scope_confidence": float(scope["confidence"]),
