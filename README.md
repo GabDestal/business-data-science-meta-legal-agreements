@@ -14,6 +14,17 @@ An AI assistant that answers questions about Meta's Terms of Service, Privacy Po
 policy pages they link to, **cites the passages it used**, and **refuses** when the answer is
 not in Meta's published documents.
 
+## Report
+
+Read report [here](report/Meta_Legal_AI_Assistant_AIDAMS.pdf).
+
+## Team
+
++ Georg Riekhakainen 
++ Capucine Gros 
++ Gabriel Destal 
++ Augustin Vlandas
++ Maya Finkelshtein
 
 ## Pipeline
 
