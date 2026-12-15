@@ -18,12 +18,11 @@ not in Meta's published documents.
 ## Pipeline
 
 ```
-question ──► EmbeddingGemma retrieval (top-k passages + similarity)
-         └─► MiniLM scope classifier (5 topics)
-                         │
-   out of scope (conf ≥ 0.6) ─► refuse
-   no passage ≥ threshold     ─► refuse + route to a topic for a human agent
-   otherwise                  ─► LLM answer from the passages only, with [n] citations
+question ──►  MiniLM scope classifier (5 topics)
+         └─► EmbeddingGemma retrieval (top-k passages + similarity)
+  │
+   out of scope ─► refuse
+   otherwise ─► LLM answer from the passages only, with [n] citations
                                  (LLM finds no support ─► refuse)
 ```
 

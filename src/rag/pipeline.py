@@ -135,7 +135,7 @@ class PolicyRAG:
                     "abstained": True, "chunks": []}
 
         if not chunks:
-            return {**result, "status": REFUSED_NOT_FOUND, "answer": REFUSAL, "abstained": True}
+            return {**result, "status": REFUSED_NOT_FOUND, "answer": REFUSAL, "abstained": True, "chunks": []}
 
         answer = None
         if interpret_with_ai:
@@ -146,5 +146,5 @@ class PolicyRAG:
         if answer is None:
             return {**result, "status": EXCERPTS_ONLY, "answer": "", "abstained": False}
         if is_llm_refusal(answer):
-            return {**result, "status": REFUSED_BY_LLM, "answer": REFUSAL, "abstained": True}
+            return {**result, "status": REFUSED_BY_LLM, "answer": REFUSAL, "abstained": True, "chunks": []}
         return {**result, "status": ANSWERED, "answer": answer, "abstained": False}
