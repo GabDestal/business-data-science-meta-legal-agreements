@@ -10,6 +10,7 @@ dependencies = [
     "joblib>=1.6.0",
     "lxml>=6.2.1",
     "openai>=3.65.0",
+    "pydotenv>=0.0.7",
     "pypdf>=7.4.0",
     "pytest>=9.2.0",
     "python-dotenv>=1.0",

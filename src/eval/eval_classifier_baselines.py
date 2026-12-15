@@ -22,7 +22,7 @@ import os
 import time
 from pathlib import Path
 from typing import Any, Callable
-
+from dotenv import load_dotenv
 import numpy as np
 from sklearn.metrics import accuracy_score, f1_score
 
@@ -40,6 +40,7 @@ ZERO_SHOT_SYSTEM_PROMPT = (
     + '\n\nReply with ONLY the exact category label (e.g., "3. User rights & controls").'
 )
 
+load_dotenv()
 
 def load_rows(path: Path, split: str | None = None) -> list[dict[str, Any]]:
     with open(path, encoding="utf-8") as f:
